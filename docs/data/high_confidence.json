@@ -1,346 +1,2642 @@
 {
-  "last_updated": "2026-12-19T00:18:01.059370+00:00",
+  "last_updated": "2026-12-19T05:40:07.075167+00:00",
   "signals": [
-    {
-      "symbol": "USDT/USD",
-      "exchange": "kraken",
-      "price": 0.9991,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 79.4,
-        "raw_score": -0.2244,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.533,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.0,
-          "bollinger_score": -0.608,
-          "volume_score": 0.0,
-          "adx": 25.4496
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.9994,
-        "take_profit": 0.9985,
-        "stop_distance_pct": 0.03,
-        "target_distance_pct": 0.06,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.9991,
-        "high": 0.9991,
-        "low": 0.9991,
-        "close": 0.9991,
-        "volume": 387655.8398,
-        "rsi": 60.6587,
-        "macd": 0.0001,
-        "macd_signal": 0.0001,
-        "macd_diff": 0.0,
-        "ema20": 0.9989,
-        "ema50": 0.9989,
-        "bb_high": 0.9992,
-        "bb_low": 0.9986,
-        "bb_pct": 0.804,
-        "adx": 25.4496,
-        "atr": 0.0002,
-        "vol_avg20": 7602110.0032,
-        "vol_ratio": 0.051
-      },
-      "rationale": "USDT/USD: rule-based engine reads SHORT at 79.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2244). [AI explanation unavailable this cycle.]"
-    },
     {
       "symbol": "EUR/USD",
       "exchange": "kraken",
-      "price": 1.0667,
+      "price": 1.0668,
       "signal": {
         "direction": "LONG",
-        "confidence_pct": 84.7,
-        "raw_score": 0.2855,
+        "confidence_pct": 80.6,
+        "raw_score": 0.2374,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": 0.824,
-          "macd_score": -0.001,
-          "ema_trend_score": -0.022,
-          "bollinger_score": 0.562,
+          "rsi_score": 0.747,
+          "macd_score": -0.0,
+          "ema_trend_score": -0.026,
+          "bollinger_score": 0.372,
           "volume_score": 0.0,
-          "adx": 31.8385
+          "adx": 34.4754
         }
       },
       "risk_levels": {
-        "stop_loss": 1.0652,
-        "take_profit": 1.0697,
-        "stop_distance_pct": 0.14,
-        "target_distance_pct": 0.28,
+        "stop_loss": 1.0656,
+        "take_profit": 1.0692,
+        "stop_distance_pct": 0.11,
+        "target_distance_pct": 0.22,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
         "open": 1.0668,
-        "high": 1.0668,
-        "low": 1.0666,
-        "close": 1.0667,
-        "volume": 140668.7521,
-        "rsi": 33.5109,
-        "macd": -0.0012,
-        "macd_signal": -0.0009,
-        "macd_diff": -0.0003,
-        "ema20": 1.0687,
-        "ema50": 1.0699,
-        "bb_high": 1.074,
-        "bb_low": 1.0647,
-        "bb_pct": 0.2192,
-        "adx": 31.8385,
-        "atr": 0.001,
-        "vol_avg20": 4810467.1582,
-        "vol_ratio": 0.0292
+        "high": 1.0669,
+        "low": 1.0668,
+        "close": 1.0668,
+        "volume": 125850.75,
+        "rsi": 35.0605,
+        "macd": -0.0011,
+        "macd_signal": -0.0011,
+        "macd_diff": -0.0,
+        "ema20": 1.068,
+        "ema50": 1.0694,
+        "bb_high": 1.0709,
+        "bb_low": 1.065,
+        "bb_pct": 0.3138,
+        "adx": 34.4754,
+        "atr": 0.0008,
+        "vol_avg20": 3500903.2254,
+        "vol_ratio": 0.0359
       },
-      "rationale": "EUR/USD: rule-based engine reads LONG at 84.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2855). [AI explanation unavailable this cycle.]"
+      "rationale": "EUR/USD: rule-based engine reads LONG at 80.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2374). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "NEAR/USD",
+      "symbol": "XRP/USD",
       "exchange": "kraken",
-      "price": 2.3621,
+      "price": 0.7916,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 81.0,
-        "raw_score": -0.2416,
+        "confidence_pct": 83.7,
+        "raw_score": -0.2727,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.703,
-          "macd_score": 0.043,
-          "ema_trend_score": 0.138,
-          "bollinger_score": -0.695,
+          "rsi_score": -0.813,
+          "macd_score": 0.012,
+          "ema_trend_score": 0.237,
+          "bollinger_score": -0.799,
           "volume_score": 0.0,
-          "adx": 28.3171
+          "adx": 30.7622
         }
       },
       "risk_levels": {
-        "stop_loss": 2.408,
-        "take_profit": 2.2703,
-        "stop_distance_pct": 1.94,
-        "target_distance_pct": 3.89,
+        "stop_loss": 0.8045,
+        "take_profit": 0.7658,
+        "stop_distance_pct": 1.63,
+        "target_distance_pct": 3.26,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 2.354,
-        "high": 2.3626,
-        "low": 2.3509,
-        "close": 2.3621,
-        "volume": 18499.8493,
-        "rsi": 64.0598,
-        "macd": 0.0223,
-        "macd_signal": 0.0137,
-        "macd_diff": 0.0086,
-        "ema20": 2.3152,
-        "ema50": 2.2993,
-        "bb_high": 2.3905,
-        "bb_low": 2.2042,
-        "bb_pct": 0.8475,
-        "adx": 28.3171,
-        "atr": 0.0306,
-        "vol_avg20": 98500.2632,
-        "vol_ratio": 0.1878
+        "open": 0.7905,
+        "high": 0.7923,
+        "low": 0.7885,
+        "close": 0.7916,
+        "volume": 475514.2866,
+        "rsi": 66.2686,
+        "macd": 0.0075,
+        "macd_signal": 0.0051,
+        "macd_diff": 0.0024,
+        "ema20": 0.7763,
+        "ema50": 0.7672,
+        "bb_high": 0.7965,
+        "bb_low": 0.7475,
+        "bb_pct": 0.8993,
+        "adx": 30.7622,
+        "atr": 0.0086,
+        "vol_avg20": 1939062.8488,
+        "vol_ratio": 0.2452
       },
-      "rationale": "NEAR/USD: rule-based engine reads SHORT at 81.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2416). [AI explanation unavailable this cycle.]"
+      "rationale": "XRP/USD: rule-based engine reads SHORT at 83.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2727). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "LINK/USD",
+      "symbol": "NEAR/USD",
       "exchange": "kraken",
-      "price": 7.8625,
+      "price": 2.4569,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 78.0,
-        "raw_score": -0.2107,
-        "trend_strength": "moderate",
+        "confidence_pct": 86.9,
+        "raw_score": -0.3151,
+        "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.804,
-          "macd_score": 0.052,
-          "ema_trend_score": 0.451,
+          "rsi_score": -1.0,
+          "macd_score": 0.063,
+          "ema_trend_score": 0.346,
           "bollinger_score": -1.0,
           "volume_score": 0.0,
-          "adx": 24.208
+          "adx": 38.6215
         }
       },
       "risk_levels": {
-        "stop_loss": 8.0056,
-        "take_profit": 7.5763,
+        "stop_loss": 2.50595,
+        "take_profit": 2.3588,
+        "stop_distance_pct": 2.0,
+        "target_distance_pct": 3.99,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 2.4333,
+        "high": 2.4612,
+        "low": 2.4239,
+        "close": 2.4569,
+        "volume": 46990.4155,
+        "rsi": 76.2274,
+        "macd": 0.043,
+        "macd_signal": 0.0305,
+        "macd_diff": 0.0126,
+        "ema20": 2.3656,
+        "ema50": 2.3254,
+        "bb_high": 2.4819,
+        "bb_low": 2.2059,
+        "bb_pct": 0.9094,
+        "adx": 38.6215,
+        "atr": 0.0327,
+        "vol_avg20": 99729.4429,
+        "vol_ratio": 0.4712
+      },
+      "rationale": "NEAR/USD: rule-based engine reads SHORT at 86.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3151). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "SUI/USD",
+      "exchange": "kraken",
+      "price": 0.6122,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 81.5,
+        "raw_score": -0.2477,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.011,
+          "ema_trend_score": 0.568,
+          "bollinger_score": -0.761,
+          "volume_score": 0.0,
+          "adx": 39.3275
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.6233,
+        "take_profit": 0.59,
+        "stop_distance_pct": 1.81,
+        "target_distance_pct": 3.63,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.6095,
+        "high": 0.6123,
+        "low": 0.6071,
+        "close": 0.6122,
+        "volume": 213591.724,
+        "rsi": 74.4725,
+        "macd": 0.0122,
+        "macd_signal": 0.0099,
+        "macd_diff": 0.0023,
+        "ema20": 0.5905,
+        "ema50": 0.5742,
+        "bb_high": 0.6205,
+        "bb_low": 0.5513,
+        "bb_pct": 0.8803,
+        "adx": 39.3275,
+        "atr": 0.0074,
+        "vol_avg20": 389569.0036,
+        "vol_ratio": 0.5483
+      },
+      "rationale": "SUI/USD: rule-based engine reads SHORT at 81.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2477). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ADA/USD",
+      "exchange": "kraken",
+      "price": 0.1353,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 86.7,
+        "raw_score": -0.3123,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.003,
+          "ema_trend_score": 0.435,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 38.3271
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.13755,
+        "take_profit": 0.1308,
+        "stop_distance_pct": 1.66,
+        "target_distance_pct": 3.33,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.1346,
+        "high": 0.1353,
+        "low": 0.1344,
+        "close": 0.1353,
+        "volume": 206118.9749,
+        "rsi": 72.629,
+        "macd": 0.002,
+        "macd_signal": 0.0015,
+        "macd_diff": 0.0005,
+        "ema20": 0.1314,
+        "ema50": 0.1286,
+        "bb_high": 0.1365,
+        "bb_low": 0.1243,
+        "bb_pct": 0.9025,
+        "adx": 38.3271,
+        "atr": 0.0015,
+        "vol_avg20": 1089808.7756,
+        "vol_ratio": 0.1891
+      },
+      "rationale": "ADA/USD: rule-based engine reads SHORT at 86.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3123). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "PEPE/USD",
+      "exchange": "kraken",
+      "price": 0.0,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 88.0,
+        "raw_score": -0.3318,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.96,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -0.611,
+          "volume_score": 0.0,
+          "adx": 37.6759
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "close": 0.0,
+        "volume": 29013433447.3704,
+        "rsi": 69.2081,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0,
+        "ema50": 0.0,
+        "bb_high": 0.0,
+        "bb_low": 0.0,
+        "bb_pct": 0.8057,
+        "adx": 37.6759,
+        "atr": 0.0,
+        "vol_avg20": 35127929816.2019,
+        "vol_ratio": 0.8259
+      },
+      "rationale": "PEPE/USD: rule-based engine reads SHORT at 88.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3318). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "DOGE/USD",
+      "exchange": "kraken",
+      "price": 0.0494,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 82.2,
+        "raw_score": -0.2554,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.469,
+          "bollinger_score": -0.663,
+          "volume_score": 0.0,
+          "adx": 41.0906
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0503,
+        "take_profit": 0.0476,
         "stop_distance_pct": 1.82,
         "target_distance_pct": 3.64,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 7.8348,
-        "high": 7.8769,
-        "low": 7.8291,
-        "close": 7.8625,
-        "volume": 25941.786,
-        "rsi": 66.0841,
-        "macd": 0.0919,
-        "macd_signal": 0.0815,
-        "macd_diff": 0.0104,
-        "ema20": 7.6963,
-        "ema50": 7.5267,
-        "bb_high": 7.8966,
-        "bb_low": 7.4494,
-        "bb_pct": 0.9239,
-        "adx": 24.208,
-        "atr": 0.0954,
-        "vol_avg20": 21791.1244,
-        "vol_ratio": 1.1905
+        "open": 0.0493,
+        "high": 0.0495,
+        "low": 0.0492,
+        "close": 0.0494,
+        "volume": 678030.5368,
+        "rsi": 71.3365,
+        "macd": 0.0009,
+        "macd_signal": 0.0007,
+        "macd_diff": 0.0002,
+        "ema20": 0.048,
+        "ema50": 0.0469,
+        "bb_high": 0.0503,
+        "bb_low": 0.0449,
+        "bb_pct": 0.8314,
+        "adx": 41.0906,
+        "atr": 0.0006,
+        "vol_avg20": 2132858.9367,
+        "vol_ratio": 0.3179
       },
-      "rationale": "LINK/USD: rule-based engine reads SHORT at 78.0% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2107). [AI explanation unavailable this cycle.]"
+      "rationale": "DOGE/USD: rule-based engine reads SHORT at 82.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2554). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "SUI/USD",
+      "symbol": "PUMP/USD",
       "exchange": "kraken",
-      "price": 0.5929,
+      "price": 0.0028,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.8,
+        "raw_score": -0.1992,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.769,
+          "bollinger_score": -0.687,
+          "volume_score": 0.0,
+          "adx": 55.2471
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0029,
+        "high": 0.0029,
+        "low": 0.0028,
+        "close": 0.0028,
+        "volume": 5877753.9346,
+        "rsi": 74.2621,
+        "macd": 0.0001,
+        "macd_signal": 0.0001,
+        "macd_diff": 0.0,
+        "ema20": 0.0027,
+        "ema50": 0.0026,
+        "bb_high": 0.0029,
+        "bb_low": 0.0026,
+        "bb_pct": 0.8436,
+        "adx": 55.2471,
+        "atr": 0.0,
+        "vol_avg20": 38481805.9273,
+        "vol_ratio": 0.1527
+      },
+      "rationale": "PUMP/USD: rule-based engine reads SHORT at 76.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1992). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "DGAI/USD",
+      "exchange": "kraken",
+      "price": 0.7665,
+      "signal": {
+        "direction": "LONG",
+        "confidence_pct": 86.1,
+        "raw_score": 0.3035,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": 1.0,
+          "macd_score": -0.004,
+          "ema_trend_score": -0.291,
+          "bollinger_score": 0.752,
+          "volume_score": 0.0,
+          "adx": 38.696
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.75465,
+        "take_profit": 0.7902,
+        "stop_distance_pct": 1.55,
+        "target_distance_pct": 3.09,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.7665,
+        "high": 0.7703,
+        "low": 0.7662,
+        "close": 0.7665,
+        "volume": 57093.5785,
+        "rsi": 28.2393,
+        "macd": -0.0097,
+        "macd_signal": -0.0088,
+        "macd_diff": -0.0009,
+        "ema20": 0.7852,
+        "ema50": 0.7968,
+        "bb_high": 0.8112,
+        "bb_low": 0.7601,
+        "bb_pct": 0.1239,
+        "adx": 38.696,
+        "atr": 0.0079,
+        "vol_avg20": 94963.5935,
+        "vol_ratio": 0.6012
+      },
+      "rationale": "DGAI/USD: rule-based engine reads LONG at 86.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.3035). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "EURC/USD",
+      "exchange": "kraken",
+      "price": 1.0669,
+      "signal": {
+        "direction": "LONG",
+        "confidence_pct": 78.7,
+        "raw_score": 0.2179,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": 0.667,
+          "macd_score": -0.0,
+          "ema_trend_score": -0.026,
+          "bollinger_score": 0.376,
+          "volume_score": 0.0,
+          "adx": 25.6879
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.0654,
+        "take_profit": 1.0699,
+        "stop_distance_pct": 0.14,
+        "target_distance_pct": 0.28,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 1.0671,
+        "high": 1.0672,
+        "low": 1.0667,
+        "close": 1.0669,
+        "volume": 5293.8261,
+        "rsi": 36.6674,
+        "macd": -0.0011,
+        "macd_signal": -0.0011,
+        "macd_diff": -0.0,
+        "ema20": 1.0681,
+        "ema50": 1.0695,
+        "bb_high": 1.071,
+        "bb_low": 1.0651,
+        "bb_pct": 0.3118,
+        "adx": 25.6879,
+        "atr": 0.001,
+        "vol_avg20": 70297.9832,
+        "vol_ratio": 0.0753
+      },
+      "rationale": "EURC/USD: rule-based engine reads LONG at 78.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2179). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "INJ/USD",
+      "exchange": "kraken",
+      "price": 5.049,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 78.6,
+        "raw_score": -0.2167,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.751,
+          "macd_score": 0.115,
+          "ema_trend_score": 0.228,
+          "bollinger_score": -0.688,
+          "volume_score": 0.0,
+          "adx": 35.4058
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 5.1384,
+        "take_profit": 4.8702,
+        "stop_distance_pct": 1.77,
+        "target_distance_pct": 3.54,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 5.059,
+        "high": 5.07,
+        "low": 5.045,
+        "close": 5.049,
+        "volume": 16319.1639,
+        "rsi": 65.0171,
+        "macd": 0.06,
+        "macd_signal": 0.0371,
+        "macd_diff": 0.0229,
+        "ema20": 4.9322,
+        "ema50": 4.8766,
+        "bb_high": 5.1205,
+        "bb_low": 4.6617,
+        "bb_pct": 0.8442,
+        "adx": 35.4058,
+        "atr": 0.0596,
+        "vol_avg20": 15093.6973,
+        "vol_ratio": 1.0812
+      },
+      "rationale": "INJ/USD: rule-based engine reads SHORT at 78.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2167). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "AVAX/USD",
+      "exchange": "kraken",
+      "price": 6.134,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.3,
+        "raw_score": -0.2338,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.897,
+          "macd_score": 0.05,
+          "ema_trend_score": 0.327,
+          "bollinger_score": -0.583,
+          "volume_score": 0.0,
+          "adx": 36.2346
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 6.2117,
+        "take_profit": 5.9786,
+        "stop_distance_pct": 1.27,
+        "target_distance_pct": 2.53,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 6.132,
+        "high": 6.136,
+        "low": 6.112,
+        "close": 6.134,
+        "volume": 611.4524,
+        "rsi": 67.9462,
+        "macd": 0.0608,
+        "macd_signal": 0.0508,
+        "macd_diff": 0.01,
+        "ema20": 6.0469,
+        "ema50": 5.9495,
+        "bb_high": 6.2168,
+        "bb_low": 5.8196,
+        "bb_pct": 0.7916,
+        "adx": 36.2346,
+        "atr": 0.0518,
+        "vol_avg20": 10524.414,
+        "vol_ratio": 0.0581
+      },
+      "rationale": "AVAX/USD: rule-based engine reads SHORT at 80.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2338). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "TRX/USD",
+      "exchange": "kraken",
+      "price": 0.282,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 84.3,
+        "raw_score": -0.2798,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.56,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.05,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 30.9041
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.28305,
+        "take_profit": 0.2799,
+        "stop_distance_pct": 0.37,
+        "target_distance_pct": 0.74,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2819,
+        "high": 0.2821,
+        "low": 0.2819,
+        "close": 0.282,
+        "volume": 19081.3789,
+        "rsi": 61.1927,
+        "macd": 0.0005,
+        "macd_signal": 0.0004,
+        "macd_diff": 0.0001,
+        "ema20": 0.2812,
+        "ema50": 0.2805,
+        "bb_high": 0.2822,
+        "bb_low": 0.2801,
+        "bb_pct": 0.9043,
+        "adx": 30.9041,
+        "atr": 0.0007,
+        "vol_avg20": 206770.2519,
+        "vol_ratio": 0.0923
+      },
+      "rationale": "TRX/USD: rule-based engine reads SHORT at 84.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2798). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "USELESS/USD",
+      "exchange": "kraken",
+      "price": 0.1008,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 82.9,
+        "raw_score": -0.2635,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.004,
+          "ema_trend_score": 0.677,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 28.5495
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.1041,
+        "take_profit": 0.0942,
+        "stop_distance_pct": 3.27,
+        "target_distance_pct": 6.55,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0988,
+        "high": 0.1009,
+        "low": 0.0988,
+        "close": 0.1008,
+        "volume": 235601.832,
+        "rsi": 72.6814,
+        "macd": 0.0022,
+        "macd_signal": 0.0013,
+        "macd_diff": 0.0009,
+        "ema20": 0.0947,
+        "ema50": 0.0916,
+        "bb_high": 0.1007,
+        "bb_low": 0.086,
+        "bb_pct": 1.0083,
+        "adx": 28.5495,
+        "atr": 0.0022,
+        "vol_avg20": 580833.1498,
+        "vol_ratio": 0.4056
+      },
+      "rationale": "USELESS/USD: rule-based engine reads SHORT at 82.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2635). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "WLD/USD",
+      "exchange": "kraken",
+      "price": 0.2609,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 81.0,
+        "raw_score": -0.2414,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.013,
+          "ema_trend_score": 1.0,
+          "bollinger_score": -1.0,
+          "volume_score": -0.297,
+          "adx": 45.2606
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.2687,
+        "take_profit": 0.2453,
+        "stop_distance_pct": 2.99,
+        "target_distance_pct": 5.98,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2558,
+        "high": 0.2638,
+        "low": 0.2558,
+        "close": 0.2609,
+        "volume": 302814.707,
+        "rsi": 81.801,
+        "macd": 0.0086,
+        "macd_signal": 0.006,
+        "macd_diff": 0.0025,
+        "ema20": 0.2379,
+        "ema50": 0.2258,
+        "bb_high": 0.2575,
+        "bb_low": 0.2103,
+        "bb_pct": 1.0717,
+        "adx": 45.2606,
+        "atr": 0.0052,
+        "vol_avg20": 184077.6332,
+        "vol_ratio": 1.645
+      },
+      "rationale": "WLD/USD: rule-based engine reads SHORT at 81.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2414). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "HBAR/USD",
+      "exchange": "kraken",
+      "price": 0.0484,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 79.8,
+        "raw_score": -0.229,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.718,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.298,
+          "bollinger_score": -0.728,
+          "volume_score": 0.0,
+          "adx": 38.7813
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.04915,
+        "take_profit": 0.0469,
+        "stop_distance_pct": 1.55,
+        "target_distance_pct": 3.1,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0484,
+        "high": 0.0485,
+        "low": 0.0484,
+        "close": 0.0484,
+        "volume": 175733.5133,
+        "rsi": 64.3604,
+        "macd": 0.0004,
+        "macd_signal": 0.0003,
+        "macd_diff": 0.0001,
+        "ema20": 0.0477,
+        "ema50": 0.047,
+        "bb_high": 0.0488,
+        "bb_low": 0.0461,
+        "bb_pct": 0.864,
+        "adx": 38.7813,
+        "atr": 0.0005,
+        "vol_avg20": 941230.3075,
+        "vol_ratio": 0.1867
+      },
+      "rationale": "HBAR/USD: rule-based engine reads SHORT at 79.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.229). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "CRV/USD",
+      "exchange": "kraken",
+      "price": 0.1368,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 85.6,
+        "raw_score": -0.2974,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.898,
+          "macd_score": 0.003,
+          "ema_trend_score": 0.383,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 29.8482
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.1392,
+        "take_profit": 0.132,
+        "stop_distance_pct": 1.75,
+        "target_distance_pct": 3.51,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.1372,
+        "high": 0.1377,
+        "low": 0.1367,
+        "close": 0.1368,
+        "volume": 142948.8966,
+        "rsi": 67.9589,
+        "macd": 0.0017,
+        "macd_signal": 0.0012,
+        "macd_diff": 0.0005,
+        "ema20": 0.1332,
+        "ema50": 0.1307,
+        "bb_high": 0.1377,
+        "bb_low": 0.1269,
+        "bb_pct": 0.9127,
+        "adx": 29.8482,
+        "atr": 0.0016,
+        "vol_avg20": 253237.0826,
+        "vol_ratio": 0.5645
+      },
+      "rationale": "CRV/USD: rule-based engine reads SHORT at 85.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2974). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ICP/USD",
+      "exchange": "kraken",
+      "price": 1.537,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 87.5,
+        "raw_score": -0.325,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.029,
+          "ema_trend_score": 0.338,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 32.7113
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.5646,
+        "take_profit": 1.4818,
+        "stop_distance_pct": 1.8,
+        "target_distance_pct": 3.59,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 1.527,
+        "high": 1.543,
+        "low": 1.525,
+        "close": 1.537,
+        "volume": 13188.8442,
+        "rsi": 70.1098,
+        "macd": 0.0193,
+        "macd_signal": 0.0134,
+        "macd_diff": 0.0059,
+        "ema20": 1.4912,
+        "ema50": 1.4664,
+        "bb_high": 1.5399,
+        "bb_low": 1.4225,
+        "bb_pct": 0.9753,
+        "adx": 32.7113,
+        "atr": 0.0184,
+        "vol_avg20": 23482.1752,
+        "vol_ratio": 0.5617
+      },
+      "rationale": "ICP/USD: rule-based engine reads SHORT at 87.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.325). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "TRUST/USD",
+      "exchange": "kraken",
+      "price": 0.0773,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 96.5,
+        "raw_score": -0.554,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.007,
+          "ema_trend_score": -0.029,
+          "bollinger_score": -1.0,
+          "volume_score": -1.0,
+          "adx": 26.7406
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0809,
+        "take_profit": 0.0701,
+        "stop_distance_pct": 4.66,
+        "target_distance_pct": 9.31,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0774,
+        "high": 0.0783,
+        "low": 0.0766,
+        "close": 0.0773,
+        "volume": 1500904.8322,
+        "rsi": 76.8659,
+        "macd": 0.0014,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0014,
+        "ema20": 0.0695,
+        "ema50": 0.0696,
+        "bb_high": 0.0752,
+        "bb_low": 0.0608,
+        "bb_pct": 1.1427,
+        "adx": 26.7406,
+        "atr": 0.0024,
+        "vol_avg20": 530478.791,
+        "vol_ratio": 2.8293
+      },
+      "rationale": "TRUST/USD: rule-based engine reads SHORT at 96.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.554). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "CC/USD",
+      "exchange": "kraken",
+      "price": 0.0786,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 86.4,
+        "raw_score": -0.3087,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.933,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.371,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 29.084
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0798,
+        "take_profit": 0.0762,
+        "stop_distance_pct": 1.53,
+        "target_distance_pct": 3.05,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0788,
+        "high": 0.0788,
+        "low": 0.0784,
+        "close": 0.0786,
+        "volume": 119180.8348,
+        "rsi": 68.6601,
+        "macd": 0.001,
+        "macd_signal": 0.0008,
+        "macd_diff": 0.0002,
+        "ema20": 0.0768,
+        "ema50": 0.0754,
+        "bb_high": 0.0789,
+        "bb_low": 0.0742,
+        "bb_pct": 0.9285,
+        "adx": 29.084,
+        "atr": 0.0008,
+        "vol_avg20": 404154.9682,
+        "vol_ratio": 0.2949
+      },
+      "rationale": "CC/USD: rule-based engine reads SHORT at 86.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3087). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "KAS/USD",
+      "exchange": "kraken",
+      "price": 0.0229,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.7,
+        "raw_score": -0.2379,
+        "trend_strength": "moderate",
+        "breakdown": {
+          "rsi_score": -0.665,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.181,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 24.2069
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.02335,
+        "take_profit": 0.022,
+        "stop_distance_pct": 1.97,
+        "target_distance_pct": 3.93,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0227,
+        "high": 0.0229,
+        "low": 0.0227,
+        "close": 0.0229,
+        "volume": 610833.7256,
+        "rsi": 63.2975,
+        "macd": 0.0002,
+        "macd_signal": 0.0001,
+        "macd_diff": 0.0001,
+        "ema20": 0.0223,
+        "ema50": 0.0221,
+        "bb_high": 0.023,
+        "bb_low": 0.0212,
+        "bb_pct": 0.9314,
+        "adx": 24.2069,
+        "atr": 0.0003,
+        "vol_avg20": 1480673.5762,
+        "vol_ratio": 0.4125
+      },
+      "rationale": "KAS/USD: rule-based engine reads SHORT at 80.7% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2379). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ARB/USD",
+      "exchange": "kraken",
+      "price": 0.1121,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 77.7,
+        "raw_score": -0.2083,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.847,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.527,
+          "bollinger_score": -0.683,
+          "volume_score": 0.0,
+          "adx": 36.4852
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.1142,
+        "take_profit": 0.1079,
+        "stop_distance_pct": 1.87,
+        "target_distance_pct": 3.75,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.1117,
+        "high": 0.1123,
+        "low": 0.1115,
+        "close": 0.1121,
+        "volume": 43499.8549,
+        "rsi": 66.9329,
+        "macd": 0.0018,
+        "macd_signal": 0.0015,
+        "macd_diff": 0.0003,
+        "ema20": 0.1091,
+        "ema50": 0.1063,
+        "bb_high": 0.1138,
+        "bb_low": 0.1028,
+        "bb_pct": 0.8413,
+        "adx": 36.4852,
+        "atr": 0.0014,
+        "vol_avg20": 302085.1694,
+        "vol_ratio": 0.144
+      },
+      "rationale": "ARB/USD: rule-based engine reads SHORT at 77.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2083). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "RENDER/USD",
+      "exchange": "kraken",
+      "price": 1.098,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 87.4,
+        "raw_score": -0.3225,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.017,
+          "ema_trend_score": 0.366,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 30.8017
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.1172,
+        "take_profit": 1.0596,
+        "stop_distance_pct": 1.75,
+        "target_distance_pct": 3.5,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 1.09,
+        "high": 1.098,
+        "low": 1.088,
+        "close": 1.098,
+        "volume": 32927.1265,
+        "rsi": 74.1516,
+        "macd": 0.0129,
+        "macd_signal": 0.0095,
+        "macd_diff": 0.0034,
+        "ema20": 1.0625,
+        "ema50": 1.0434,
+        "bb_high": 1.0943,
+        "bb_low": 1.019,
+        "bb_pct": 1.0491,
+        "adx": 30.8017,
+        "atr": 0.0128,
+        "vol_avg20": 29134.3726,
+        "vol_ratio": 1.1302
+      },
+      "rationale": "RENDER/USD: rule-based engine reads SHORT at 87.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3225). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "VIRTUAL/USD",
+      "exchange": "kraken",
+      "price": 0.3299,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 79.8,
+        "raw_score": -0.2295,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.015,
+          "ema_trend_score": 1.0,
+          "bollinger_score": -1.0,
+          "volume_score": -0.222,
+          "adx": 50.8933
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.34085,
+        "take_profit": 0.308,
+        "stop_distance_pct": 3.32,
+        "target_distance_pct": 6.64,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.3309,
+        "high": 0.3347,
+        "low": 0.3266,
+        "close": 0.3299,
+        "volume": 154014.6309,
+        "rsi": 80.7686,
+        "macd": 0.0142,
+        "macd_signal": 0.0112,
+        "macd_diff": 0.003,
+        "ema20": 0.3026,
+        "ema50": 0.285,
+        "bb_high": 0.338,
+        "bb_low": 0.2558,
+        "bb_pct": 0.9015,
+        "adx": 50.8933,
+        "atr": 0.0073,
+        "vol_avg20": 100504.5529,
+        "vol_ratio": 1.5324
+      },
+      "rationale": "VIRTUAL/USD: rule-based engine reads SHORT at 79.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2295). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "SHIB/USD",
+      "exchange": "kraken",
+      "price": 0.0,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 88.2,
+        "raw_score": -0.3345,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.913,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -0.708,
+          "volume_score": 0.0,
+          "adx": 36.1314
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0,
+        "high": 0.0,
+        "low": 0.0,
+        "close": 0.0,
+        "volume": 7246293716.257,
+        "rsi": 68.2589,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0,
+        "ema50": 0.0,
+        "bb_high": 0.0,
+        "bb_low": 0.0,
+        "bb_pct": 0.8541,
+        "adx": 36.1314,
+        "atr": 0.0,
+        "vol_avg20": 8816045169.0189,
+        "vol_ratio": 0.8219
+      },
+      "rationale": "SHIB/USD: rule-based engine reads SHORT at 88.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3345). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ONDO/USD",
+      "exchange": "kraken",
+      "price": 0.2238,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 81.7,
+        "raw_score": -0.2495,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.005,
+          "ema_trend_score": 0.472,
+          "bollinger_score": -0.634,
+          "volume_score": 0.0,
+          "adx": 42.0598
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.22785,
+        "take_profit": 0.2157,
+        "stop_distance_pct": 1.81,
+        "target_distance_pct": 3.62,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2237,
+        "high": 0.2241,
+        "low": 0.2228,
+        "close": 0.2238,
+        "volume": 68358.179,
+        "rsi": 73.7019,
+        "macd": 0.0043,
+        "macd_signal": 0.0033,
+        "macd_diff": 0.001,
+        "ema20": 0.2168,
+        "ema50": 0.2118,
+        "bb_high": 0.2291,
+        "bb_low": 0.2001,
+        "bb_pct": 0.8172,
+        "adx": 42.0598,
+        "atr": 0.0027,
+        "vol_avg20": 126635.2572,
+        "vol_ratio": 0.5398
+      },
+      "rationale": "ONDO/USD: rule-based engine reads SHORT at 81.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2495). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "INIT/USD",
+      "exchange": "kraken",
+      "price": 0.3137,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.5,
+        "raw_score": -0.1964,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.014,
+          "ema_trend_score": 1.0,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 49.0052
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.33185,
+        "take_profit": 0.2774,
+        "stop_distance_pct": 5.79,
+        "target_distance_pct": 11.57,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2916,
+        "high": 0.3182,
+        "low": 0.2916,
+        "close": 0.3137,
+        "volume": 78956.8659,
+        "rsi": 80.0704,
+        "macd": 0.0149,
+        "macd_signal": 0.012,
+        "macd_diff": 0.0029,
+        "ema20": 0.271,
+        "ema50": 0.2451,
+        "bb_high": 0.2988,
+        "bb_low": 0.2385,
+        "bb_pct": 1.2462,
+        "adx": 49.0052,
+        "atr": 0.0121,
+        "vol_avg20": 85630.6964,
+        "vol_ratio": 0.9221
+      },
+      "rationale": "INIT/USD: rule-based engine reads SHORT at 76.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1964). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "XPL/USD",
+      "exchange": "kraken",
+      "price": 0.0258,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.3,
+        "raw_score": -0.2344,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.683,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.241,
+          "bollinger_score": -0.746,
+          "volume_score": 0.0,
+          "adx": 31.7113
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0264,
+        "take_profit": 0.0246,
+        "stop_distance_pct": 2.33,
+        "target_distance_pct": 4.65,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0259,
+        "high": 0.0261,
+        "low": 0.0258,
+        "close": 0.0258,
+        "volume": 175693.3515,
+        "rsi": 63.6669,
+        "macd": 0.0003,
+        "macd_signal": 0.0002,
+        "macd_diff": 0.0001,
+        "ema20": 0.0252,
+        "ema50": 0.0249,
+        "bb_high": 0.0261,
+        "bb_low": 0.0241,
+        "bb_pct": 0.8729,
+        "adx": 31.7113,
+        "atr": 0.0004,
+        "vol_avg20": 982401.9622,
+        "vol_ratio": 0.1788
+      },
+      "rationale": "XPL/USD: rule-based engine reads SHORT at 80.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2344). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ZRO/USD",
+      "exchange": "kraken",
+      "price": 0.715,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 89.8,
+        "raw_score": -0.363,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.02,
+          "ema_trend_score": 0.44,
+          "bollinger_score": -1.0,
+          "volume_score": -0.374,
+          "adx": 33.2844
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.7312,
+        "take_profit": 0.6826,
+        "stop_distance_pct": 2.27,
+        "target_distance_pct": 4.53,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.705,
+        "high": 0.717,
+        "low": 0.705,
+        "close": 0.715,
+        "volume": 58231.8628,
+        "rsi": 71.4724,
+        "macd": 0.0119,
+        "macd_signal": 0.008,
+        "macd_diff": 0.004,
+        "ema20": 0.6822,
+        "ema50": 0.6675,
+        "bb_high": 0.7124,
+        "bb_low": 0.6399,
+        "bb_pct": 1.0359,
+        "adx": 33.2844,
+        "atr": 0.0108,
+        "vol_avg20": 33062.2095,
+        "vol_ratio": 1.7613
+      },
+      "rationale": "ZRO/USD: rule-based engine reads SHORT at 89.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.363). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "GRASS/USD",
+      "exchange": "kraken",
+      "price": 0.3248,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 75.7,
+        "raw_score": -0.1891,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.945,
+          "macd_score": 0.004,
+          "ema_trend_score": 0.587,
+          "bollinger_score": -0.475,
+          "volume_score": 0.0,
+          "adx": 40.9749
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.332,
+        "take_profit": 0.3104,
+        "stop_distance_pct": 2.22,
+        "target_distance_pct": 4.43,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.3248,
+        "high": 0.3251,
+        "low": 0.3245,
+        "close": 0.3248,
+        "volume": 369.5623,
+        "rsi": 68.9062,
+        "macd": 0.0072,
+        "macd_signal": 0.0064,
+        "macd_diff": 0.0008,
+        "ema20": 0.3154,
+        "ema50": 0.3064,
+        "bb_high": 0.3384,
+        "bb_low": 0.2865,
+        "bb_pct": 0.7376,
+        "adx": 40.9749,
+        "atr": 0.0048,
+        "vol_avg20": 74438.7648,
+        "vol_ratio": 0.005
+      },
+      "rationale": "GRASS/USD: rule-based engine reads SHORT at 75.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1891). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "PENGU/USD",
+      "exchange": "kraken",
+      "price": 0.0034,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 81.1,
+        "raw_score": -0.2433,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.606,
+          "bollinger_score": -0.763,
+          "volume_score": 0.0,
+          "adx": 32.5234
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0034,
+        "high": 0.0034,
+        "low": 0.0034,
+        "close": 0.0034,
+        "volume": 3239849.5463,
+        "rsi": 73.3976,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0034,
+        "ema50": 0.0033,
+        "bb_high": 0.0035,
+        "bb_low": 0.0032,
+        "bb_pct": 0.8816,
+        "adx": 32.5234,
+        "atr": 0.0,
+        "vol_avg20": 5995863.6169,
+        "vol_ratio": 0.5403
+      },
+      "rationale": "PENGU/USD: rule-based engine reads SHORT at 81.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2433). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "POL/USD",
+      "exchange": "kraken",
+      "price": 0.0609,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 78.4,
+        "raw_score": -0.2149,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.615,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.168,
+          "bollinger_score": -0.633,
+          "volume_score": 0.0,
+          "adx": 27.4165
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0618,
+        "take_profit": 0.0591,
+        "stop_distance_pct": 1.48,
+        "target_distance_pct": 2.96,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0609,
+        "high": 0.0609,
+        "low": 0.0608,
+        "close": 0.0609,
+        "volume": 7916.4756,
+        "rsi": 62.304,
+        "macd": 0.0004,
+        "macd_signal": 0.0003,
+        "macd_diff": 0.0002,
+        "ema20": 0.06,
+        "ema50": 0.0595,
+        "bb_high": 0.0617,
+        "bb_low": 0.0574,
+        "bb_pct": 0.8164,
+        "adx": 27.4165,
+        "atr": 0.0006,
+        "vol_avg20": 286051.9785,
+        "vol_ratio": 0.0277
+      },
+      "rationale": "POL/USD: rule-based engine reads SHORT at 78.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2149). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "TRUMP/USD",
+      "exchange": "kraken",
+      "price": 0.7877,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.2,
+        "raw_score": -0.1939,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.399,
+          "macd_score": 0.021,
+          "ema_trend_score": -0.039,
+          "bollinger_score": -0.611,
+          "volume_score": 0.0,
+          "adx": 27.6681
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.80435,
+        "take_profit": 0.7544,
+        "stop_distance_pct": 2.11,
+        "target_distance_pct": 4.23,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.7854,
+        "high": 0.7877,
+        "low": 0.7821,
+        "close": 0.7877,
+        "volume": 2371.5312,
+        "rsi": 57.9888,
+        "macd": 0.0044,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0043,
+        "ema20": 0.7756,
+        "ema50": 0.7771,
+        "bb_high": 0.8009,
+        "bb_low": 0.7331,
+        "bb_pct": 0.8057,
+        "adx": 27.6681,
+        "atr": 0.0111,
+        "vol_avg20": 18361.8361,
+        "vol_ratio": 0.1292
+      },
+      "rationale": "TRUMP/USD: rule-based engine reads SHORT at 76.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1939). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ATOM/USD",
+      "exchange": "kraken",
+      "price": 0.9869,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 85.9,
+        "raw_score": -0.3008,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.021,
+          "ema_trend_score": 0.296,
+          "bollinger_score": -0.768,
+          "volume_score": 0.0,
+          "adx": 36.6368
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.00175,
+        "take_profit": 0.9572,
+        "stop_distance_pct": 1.5,
+        "target_distance_pct": 3.01,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.9871,
+        "high": 0.9881,
+        "low": 0.9849,
+        "close": 0.9869,
+        "volume": 638.8534,
+        "rsi": 71.0911,
+        "macd": 0.014,
+        "macd_signal": 0.0098,
+        "macd_diff": 0.0042,
+        "ema20": 0.9607,
+        "ema50": 0.9467,
+        "bb_high": 0.9969,
+        "bb_low": 0.9105,
+        "bb_pct": 0.8839,
+        "adx": 36.6368,
+        "atr": 0.0099,
+        "vol_avg20": 13306.2134,
+        "vol_ratio": 0.048
+      },
+      "rationale": "ATOM/USD: rule-based engine reads SHORT at 85.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3008). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "REQ/USD",
+      "exchange": "kraken",
+      "price": 0.0339,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 83.0,
+        "raw_score": -0.2647,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.459,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 42.0373
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.03465,
+        "take_profit": 0.0324,
+        "stop_distance_pct": 2.21,
+        "target_distance_pct": 4.42,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0339,
+        "high": 0.0339,
+        "low": 0.0339,
+        "close": 0.0339,
+        "volume": 139.8962,
+        "rsi": 59.1852,
+        "macd": 0.0001,
+        "macd_signal": -0.0,
+        "macd_diff": 0.0001,
+        "ema20": 0.0334,
+        "ema50": 0.0334,
+        "bb_high": 0.0341,
+        "bb_low": 0.0322,
+        "bb_pct": 0.9094,
+        "adx": 42.0373,
+        "atr": 0.0005,
+        "vol_avg20": 347645.9109,
+        "vol_ratio": 0.0004
+      },
+      "rationale": "REQ/USD: rule-based engine reads SHORT at 83.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2647). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "XCN/USD",
+      "exchange": "kraken",
+      "price": 0.0026,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 78.0,
+        "raw_score": -0.2108,
+        "trend_strength": "moderate",
+        "breakdown": {
+          "rsi_score": -0.62,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -0.621,
+          "volume_score": 0.0,
+          "adx": 23.0948
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0026,
+        "high": 0.0026,
+        "low": 0.0026,
+        "close": 0.0026,
+        "volume": 2559322.7724,
+        "rsi": 62.3914,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0026,
+        "ema50": 0.0026,
+        "bb_high": 0.0026,
+        "bb_low": 0.0025,
+        "bb_pct": 0.8103,
+        "adx": 23.0948,
+        "atr": 0.0,
+        "vol_avg20": 4235205.4727,
+        "vol_ratio": 0.6043
+      },
+      "rationale": "XCN/USD: rule-based engine reads SHORT at 78.0% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2108). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "SKY/USD",
+      "exchange": "kraken",
+      "price": 0.045,
+      "signal": {
+        "direction": "LONG",
+        "confidence_pct": 86.4,
+        "raw_score": 0.3076,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": 0.419,
+          "macd_score": -0.001,
+          "ema_trend_score": 0.265,
+          "bollinger_score": 1.0,
+          "volume_score": 0.0,
+          "adx": 26.9288
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0441,
+        "take_profit": 0.0468,
+        "stop_distance_pct": 2.0,
+        "target_distance_pct": 4.0,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.045,
+        "high": 0.0451,
+        "low": 0.0449,
+        "close": 0.045,
+        "volume": 61711.8024,
+        "rsi": 41.6164,
+        "macd": -0.0001,
+        "macd_signal": 0.0002,
+        "macd_diff": -0.0002,
+        "ema20": 0.0458,
+        "ema50": 0.0452,
+        "bb_high": 0.0472,
+        "bb_low": 0.0448,
+        "bb_pct": 0.0794,
+        "adx": 26.9288,
+        "atr": 0.0006,
+        "vol_avg20": 284173.7493,
+        "vol_ratio": 0.2172
+      },
+      "rationale": "SKY/USD: rule-based engine reads LONG at 86.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.3076). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "JUP/USD",
+      "exchange": "kraken",
+      "price": 0.206,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 83.1,
+        "raw_score": -0.266,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.003,
+          "ema_trend_score": 0.438,
+          "bollinger_score": -0.696,
+          "volume_score": 0.0,
+          "adx": 36.6595
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.2093,
+        "take_profit": 0.1994,
+        "stop_distance_pct": 1.6,
+        "target_distance_pct": 3.2,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2052,
+        "high": 0.2063,
+        "low": 0.2051,
+        "close": 0.206,
+        "volume": 13046.8353,
+        "rsi": 70.2181,
+        "macd": 0.003,
+        "macd_signal": 0.0025,
+        "macd_diff": 0.0006,
+        "ema20": 0.2006,
+        "ema50": 0.1963,
+        "bb_high": 0.2089,
+        "bb_low": 0.1899,
+        "bb_pct": 0.848,
+        "adx": 36.6595,
+        "atr": 0.0022,
+        "vol_avg20": 59814.3066,
+        "vol_ratio": 0.2181
+      },
+      "rationale": "JUP/USD: rule-based engine reads SHORT at 83.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.266). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ORCA/USD",
+      "exchange": "kraken",
+      "price": 1.019,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.9,
+        "raw_score": -0.2403,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.011,
+          "ema_trend_score": 0.443,
+          "bollinger_score": -0.546,
+          "volume_score": 0.0,
+          "adx": 42.9676
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.0286,
+        "take_profit": 0.9998,
+        "stop_distance_pct": 0.94,
+        "target_distance_pct": 1.88,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 1.019,
+        "high": 1.019,
+        "low": 1.019,
+        "close": 1.019,
+        "volume": 0.0,
+        "rsi": 74.7797,
+        "macd": 0.0169,
+        "macd_signal": 0.0146,
+        "macd_diff": 0.0023,
+        "ema20": 0.9961,
+        "ema50": 0.9745,
+        "bb_high": 1.0438,
+        "bb_low": 0.9346,
+        "bb_pct": 0.7728,
+        "adx": 42.9676,
+        "atr": 0.0064,
+        "vol_avg20": 11781.18,
+        "vol_ratio": 0.0
+      },
+      "rationale": "ORCA/USD: rule-based engine reads SHORT at 80.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2403). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "ASTER/USD",
+      "exchange": "kraken",
+      "price": 0.4127,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 86.6,
+        "raw_score": -0.3109,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.005,
+          "ema_trend_score": 0.255,
+          "bollinger_score": -0.754,
+          "volume_score": 0.0,
+          "adx": 37.497
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.4172,
+        "take_profit": 0.4037,
+        "stop_distance_pct": 1.09,
+        "target_distance_pct": 2.18,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.4122,
+        "high": 0.4137,
+        "low": 0.4121,
+        "close": 0.4127,
+        "volume": 18514.7996,
+        "rsi": 71.5889,
+        "macd": 0.004,
+        "macd_signal": 0.0031,
+        "macd_diff": 0.001,
+        "ema20": 0.4056,
+        "ema50": 0.4005,
+        "bb_high": 0.4155,
+        "bb_low": 0.3924,
+        "bb_pct": 0.8768,
+        "adx": 37.497,
+        "atr": 0.003,
+        "vol_avg20": 23026.6647,
+        "vol_ratio": 0.8041
+      },
+      "rationale": "ASTER/USD: rule-based engine reads SHORT at 86.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3109). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "WLFI/USD",
+      "exchange": "kraken",
+      "price": 0.0068,
       "signal": {
         "direction": "SHORT",
         "confidence_pct": 82.4,
         "raw_score": -0.2578,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.924,
-          "macd_score": 0.008,
-          "ema_trend_score": 0.413,
-          "bollinger_score": -0.743,
-          "volume_score": 0.0,
-          "adx": 29.9216
+          "rsi_score": -0.634,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.303,
+          "bollinger_score": -0.733,
+          "volume_score": -0.334,
+          "adx": 30.2857
         }
       },
       "risk_levels": {
-        "stop_loss": 0.60325,
-        "take_profit": 0.5722,
-        "stop_distance_pct": 1.75,
-        "target_distance_pct": 3.49,
+        "stop_loss": 0.00695,
+        "take_profit": 0.0065,
+        "stop_distance_pct": 2.21,
+        "target_distance_pct": 4.41,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 0.5906,
-        "high": 0.5931,
-        "low": 0.5904,
-        "close": 0.5929,
-        "volume": 61136.6826,
-        "rsi": 68.4889,
-        "macd": 0.0083,
-        "macd_signal": 0.0066,
-        "macd_diff": 0.0017,
-        "ema20": 0.578,
-        "ema50": 0.5663,
-        "bb_high": 0.5995,
-        "bb_low": 0.5479,
-        "bb_pct": 0.8715,
-        "adx": 29.9216,
-        "atr": 0.0069,
-        "vol_avg20": 282950.7435,
-        "vol_ratio": 0.2161
+        "open": 0.0068,
+        "high": 0.0069,
+        "low": 0.0068,
+        "close": 0.0068,
+        "volume": 1528273.8303,
+        "rsi": 62.6756,
+        "macd": 0.0001,
+        "macd_signal": 0.0001,
+        "macd_diff": 0.0,
+        "ema20": 0.0067,
+        "ema50": 0.0066,
+        "bb_high": 0.0069,
+        "bb_low": 0.0065,
+        "bb_pct": 0.8664,
+        "adx": 30.2857,
+        "atr": 0.0001,
+        "vol_avg20": 898636.9922,
+        "vol_ratio": 1.7007
       },
-      "rationale": "SUI/USD: rule-based engine reads SHORT at 82.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2578). [AI explanation unavailable this cycle.]"
+      "rationale": "WLFI/USD: rule-based engine reads SHORT at 82.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2578). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "PAXG/USD",
+      "symbol": "AERO/USD",
       "exchange": "kraken",
-      "price": 3630.33,
+      "price": 0.3842,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.4,
+        "raw_score": -0.1961,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.006,
+          "ema_trend_score": 0.766,
+          "bollinger_score": -0.673,
+          "volume_score": 0.0,
+          "adx": 47.588
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.3923,
+        "take_profit": 0.368,
+        "stop_distance_pct": 2.11,
+        "target_distance_pct": 4.22,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.3825,
+        "high": 0.3848,
+        "low": 0.3813,
+        "close": 0.3842,
+        "volume": 4569.5147,
+        "rsi": 72.8216,
+        "macd": 0.0091,
+        "macd_signal": 0.0078,
+        "macd_diff": 0.0013,
+        "ema20": 0.3715,
+        "ema50": 0.3578,
+        "bb_high": 0.3917,
+        "bb_low": 0.3458,
+        "bb_pct": 0.8364,
+        "adx": 47.588,
+        "atr": 0.0054,
+        "vol_avg20": 25550.8089,
+        "vol_ratio": 0.1788
+      },
+      "rationale": "AERO/USD: rule-based engine reads SHORT at 76.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1961). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "DASH/USD",
+      "exchange": "kraken",
+      "price": 29.327,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.0,
+        "raw_score": -0.2309,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.399,
+          "ema_trend_score": 0.347,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 33.0489
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 29.73095,
+        "take_profit": 28.5191,
+        "stop_distance_pct": 1.38,
+        "target_distance_pct": 2.75,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 29.209,
+        "high": 29.327,
+        "low": 29.117,
+        "close": 29.327,
+        "volume": 142.1933,
+        "rsi": 71.9886,
+        "macd": 0.3547,
+        "macd_signal": 0.2749,
+        "macd_diff": 0.0798,
+        "ema20": 28.6411,
+        "ema50": 28.1529,
+        "bb_high": 29.5287,
+        "bb_low": 27.4452,
+        "bb_pct": 0.9032,
+        "adx": 33.0489,
+        "atr": 0.2693,
+        "vol_avg20": 306.5932,
+        "vol_ratio": 0.4638
+      },
+      "rationale": "DASH/USD: rule-based engine reads SHORT at 80.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2309). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "WIF/USD",
+      "exchange": "kraken",
+      "price": 0.1201,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.2,
+        "raw_score": -0.1937,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.785,
+          "macd_score": 0.003,
+          "ema_trend_score": 0.547,
+          "bollinger_score": -0.716,
+          "volume_score": 0.0,
+          "adx": 37.5709
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.12265,
+        "take_profit": 0.115,
+        "stop_distance_pct": 2.12,
+        "target_distance_pct": 4.25,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.1199,
+        "high": 0.1207,
+        "low": 0.1199,
+        "close": 0.1201,
+        "volume": 20650.5392,
+        "rsi": 65.6934,
+        "macd": 0.0021,
+        "macd_signal": 0.0016,
+        "macd_diff": 0.0005,
+        "ema20": 0.1165,
+        "ema50": 0.1134,
+        "bb_high": 0.1219,
+        "bb_low": 0.1091,
+        "bb_pct": 0.8582,
+        "adx": 37.5709,
+        "atr": 0.0017,
+        "vol_avg20": 81237.6442,
+        "vol_ratio": 0.2542
+      },
+      "rationale": "WIF/USD: rule-based engine reads SHORT at 76.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1937). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "SPX/USD",
+      "exchange": "kraken",
+      "price": 0.2579,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.3,
+        "raw_score": -0.1947,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.771,
+          "macd_score": 0.004,
+          "ema_trend_score": 0.465,
+          "bollinger_score": -0.64,
+          "volume_score": 0.0,
+          "adx": 34.546
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.26285,
+        "take_profit": 0.248,
+        "stop_distance_pct": 1.92,
+        "target_distance_pct": 3.84,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2575,
+        "high": 0.2581,
+        "low": 0.2571,
+        "close": 0.2579,
+        "volume": 5612.6282,
+        "rsi": 65.4136,
+        "macd": 0.0045,
+        "macd_signal": 0.0038,
+        "macd_diff": 0.0008,
+        "ema20": 0.2509,
+        "ema50": 0.2452,
+        "bb_high": 0.2629,
+        "bb_low": 0.2352,
+        "bb_pct": 0.8201,
+        "adx": 34.546,
+        "atr": 0.0033,
+        "vol_avg20": 35620.6254,
+        "vol_ratio": 0.1576
+      },
+      "rationale": "SPX/USD: rule-based engine reads SHORT at 76.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1947). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "FLR/USD",
+      "exchange": "kraken",
+      "price": 0.0041,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 85.0,
+        "raw_score": -0.2897,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.959,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.5,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 30.4986
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0041,
+        "high": 0.0041,
+        "low": 0.0041,
+        "close": 0.0041,
+        "volume": 658360.6774,
+        "rsi": 69.1758,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0041,
+        "ema50": 0.004,
+        "bb_high": 0.0041,
+        "bb_low": 0.0039,
+        "bb_pct": 0.9154,
+        "adx": 30.4986,
+        "atr": 0.0,
+        "vol_avg20": 1979700.2483,
+        "vol_ratio": 0.3326
+      },
+      "rationale": "FLR/USD: rule-based engine reads SHORT at 85.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2897). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "POND/USD",
+      "exchange": "kraken",
+      "price": 0.0009,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 90.5,
+        "raw_score": -0.3759,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.904,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 64.2422
+        }
+      },
+      "risk_levels": null,
+      "indicators": {
+        "open": 0.0009,
+        "high": 0.0009,
+        "low": 0.0009,
+        "close": 0.0009,
+        "volume": 403958.6003,
+        "rsi": 68.0724,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0008,
+        "ema50": 0.0008,
+        "bb_high": 0.0009,
+        "bb_low": 0.0008,
+        "bb_pct": 0.9105,
+        "adx": 64.2422,
+        "atr": 0.0,
+        "vol_avg20": 681004.4987,
+        "vol_ratio": 0.5932
+      },
+      "rationale": "POND/USD: rule-based engine reads SHORT at 90.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3759). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "GENIUS/USD",
+      "exchange": "kraken",
+      "price": 0.2472,
       "signal": {
         "direction": "LONG",
-        "confidence_pct": 83.8,
-        "raw_score": 0.2736,
-        "trend_strength": "moderate",
+        "confidence_pct": 78.2,
+        "raw_score": 0.2132,
+        "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": 0.283,
-          "macd_score": 1.0,
-          "ema_trend_score": -0.056,
-          "bollinger_score": 0.082,
-          "volume_score": 0.0,
-          "adx": 22.1839
+          "rsi_score": 0.781,
+          "macd_score": -0.012,
+          "ema_trend_score": -0.468,
+          "bollinger_score": 0.518,
+          "volume_score": 0.247,
+          "adx": 41.1918
         }
       },
       "risk_levels": {
-        "stop_loss": 3615.49485,
-        "take_profit": 3660.0003,
-        "stop_distance_pct": 0.41,
-        "target_distance_pct": 0.82,
+        "stop_loss": 0.23715,
+        "take_profit": 0.2673,
+        "stop_distance_pct": 4.07,
+        "target_distance_pct": 8.13,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 3630.54,
-        "high": 3630.86,
-        "low": 3630.32,
-        "close": 3630.33,
-        "volume": 0.152,
-        "rsi": 44.3473,
-        "macd": -6.5885,
-        "macd_signal": -7.7633,
-        "macd_diff": 1.1748,
-        "ema20": 3635.1843,
-        "ema50": 3645.3183,
-        "bb_high": 3652.6405,
-        "bb_low": 3611.4075,
-        "bb_pct": 0.4589,
-        "adx": 22.1839,
-        "atr": 9.8901,
-        "vol_avg20": 41.7294,
-        "vol_ratio": 0.0036
+        "open": 0.2471,
+        "high": 0.2489,
+        "low": 0.2455,
+        "close": 0.2472,
+        "volume": 41170.7107,
+        "rsi": 34.3891,
+        "macd": -0.0102,
+        "macd_signal": -0.0078,
+        "macd_diff": -0.0024,
+        "ema20": 0.2627,
+        "ema50": 0.269,
+        "bb_high": 0.3108,
+        "bb_low": 0.227,
+        "bb_pct": 0.241,
+        "adx": 41.1918,
+        "atr": 0.0067,
+        "vol_avg20": 26222.7006,
+        "vol_ratio": 1.57
       },
-      "rationale": "PAXG/USD: rule-based engine reads LONG at 83.8% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score 0.2736). [AI explanation unavailable this cycle.]"
+      "rationale": "GENIUS/USD: rule-based engine reads LONG at 78.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2132). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "ADA/USD",
+      "symbol": "SEI/USD",
       "exchange": "kraken",
-      "price": 0.1317,
+      "price": 0.0313,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 78.9,
+        "raw_score": -0.2197,
+        "trend_strength": "moderate",
+        "breakdown": {
+          "rsi_score": -0.815,
+          "macd_score": 0.001,
+          "ema_trend_score": 0.264,
+          "bollinger_score": -0.717,
+          "volume_score": 0.0,
+          "adx": 23.9167
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.03175,
+        "take_profit": 0.0304,
+        "stop_distance_pct": 1.44,
+        "target_distance_pct": 2.88,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0314,
+        "high": 0.0314,
+        "low": 0.0313,
+        "close": 0.0313,
+        "volume": 36281.5372,
+        "rsi": 66.3048,
+        "macd": 0.0003,
+        "macd_signal": 0.0002,
+        "macd_diff": 0.0001,
+        "ema20": 0.0307,
+        "ema50": 0.0303,
+        "bb_high": 0.0316,
+        "bb_low": 0.0296,
+        "bb_pct": 0.8587,
+        "adx": 23.9167,
+        "atr": 0.0003,
+        "vol_avg20": 229867.7357,
+        "vol_ratio": 0.1578
+      },
+      "rationale": "SEI/USD: rule-based engine reads SHORT at 78.9% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2197). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "LDO/USD",
+      "exchange": "kraken",
+      "price": 0.2236,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 86.8,
+        "raw_score": -0.3139,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.004,
+          "ema_trend_score": 0.724,
+          "bollinger_score": -1.0,
+          "volume_score": -0.399,
+          "adx": 59.1816
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.2281,
+        "take_profit": 0.2146,
+        "stop_distance_pct": 2.01,
+        "target_distance_pct": 4.03,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2248,
+        "high": 0.225,
+        "low": 0.2224,
+        "close": 0.2236,
+        "volume": 54418.0901,
+        "rsi": 76.8715,
+        "macd": 0.0047,
+        "macd_signal": 0.0038,
+        "macd_diff": 0.0009,
+        "ema20": 0.2146,
+        "ema50": 0.2071,
+        "bb_high": 0.2247,
+        "bb_low": 0.2016,
+        "bb_pct": 0.9513,
+        "adx": 59.1816,
+        "atr": 0.003,
+        "vol_avg20": 30259.4848,
+        "vol_ratio": 1.7984
+      },
+      "rationale": "LDO/USD: rule-based engine reads SHORT at 86.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3139). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "TIA/USD",
+      "exchange": "kraken",
+      "price": 0.2587,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 85.9,
+        "raw_score": -0.3018,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.955,
+          "macd_score": 0.004,
+          "ema_trend_score": 0.43,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 33.7498
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.2635,
+        "take_profit": 0.2491,
+        "stop_distance_pct": 1.86,
+        "target_distance_pct": 3.71,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.2593,
+        "high": 0.2602,
+        "low": 0.2585,
+        "close": 0.2587,
+        "volume": 12994.6846,
+        "rsi": 69.0908,
+        "macd": 0.0033,
+        "macd_signal": 0.0027,
+        "macd_diff": 0.0007,
+        "ema20": 0.252,
+        "ema50": 0.2467,
+        "bb_high": 0.2605,
+        "bb_low": 0.2404,
+        "bb_pct": 0.9092,
+        "adx": 33.7498,
+        "atr": 0.0032,
+        "vol_avg20": 25378.9761,
+        "vol_ratio": 0.512
+      },
+      "rationale": "TIA/USD: rule-based engine reads SHORT at 85.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3018). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "AKT/USD",
+      "exchange": "kraken",
+      "price": 0.3814,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.1,
+        "raw_score": -0.1932,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.56,
+          "macd_score": 0.006,
+          "ema_trend_score": 0.177,
+          "bollinger_score": -0.601,
+          "volume_score": 0.0,
+          "adx": 26.415
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.3886,
+        "take_profit": 0.367,
+        "stop_distance_pct": 1.89,
+        "target_distance_pct": 3.78,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.3797,
+        "high": 0.3822,
+        "low": 0.3786,
+        "close": 0.3814,
+        "volume": 2953.0071,
+        "rsi": 61.1992,
+        "macd": 0.0027,
+        "macd_signal": 0.0015,
+        "macd_diff": 0.0012,
+        "ema20": 0.3758,
+        "ema50": 0.3725,
+        "bb_high": 0.3873,
+        "bb_low": 0.3576,
+        "bb_pct": 0.8006,
+        "adx": 26.415,
+        "atr": 0.0048,
+        "vol_avg20": 15092.7507,
+        "vol_ratio": 0.1957
+      },
+      "rationale": "AKT/USD: rule-based engine reads SHORT at 76.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1932). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "NPC/USD",
+      "exchange": "kraken",
+      "price": 0.0099,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 76.4,
+        "raw_score": -0.1958,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -0.967,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.645,
+          "bollinger_score": -0.554,
+          "volume_score": 0.0,
+          "adx": 32.8906
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.0102,
+        "take_profit": 0.0093,
+        "stop_distance_pct": 3.03,
+        "target_distance_pct": 6.06,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.0099,
+        "high": 0.01,
+        "low": 0.0099,
+        "close": 0.0099,
+        "volume": 11284.3519,
+        "rsi": 69.3396,
+        "macd": 0.0002,
+        "macd_signal": 0.0002,
+        "macd_diff": 0.0,
+        "ema20": 0.0096,
+        "ema50": 0.0093,
+        "bb_high": 0.0102,
+        "bb_low": 0.0088,
+        "bb_pct": 0.7771,
+        "adx": 32.8906,
+        "atr": 0.0002,
+        "vol_avg20": 751400.2236,
+        "vol_ratio": 0.015
+      },
+      "rationale": "NPC/USD: rule-based engine reads SHORT at 76.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1958). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "XTZ/USD",
+      "exchange": "kraken",
+      "price": 0.1919,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 87.4,
+        "raw_score": -0.3229,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.002,
+          "ema_trend_score": 0.383,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 30.1342
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.1949,
+        "take_profit": 0.1859,
+        "stop_distance_pct": 1.56,
+        "target_distance_pct": 3.13,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.1913,
+        "high": 0.192,
+        "low": 0.1913,
+        "close": 0.1919,
+        "volume": 4662.7074,
+        "rsi": 72.2883,
+        "macd": 0.0024,
+        "macd_signal": 0.002,
+        "macd_diff": 0.0004,
+        "ema20": 0.1863,
+        "ema50": 0.1828,
+        "bb_high": 0.1928,
+        "bb_low": 0.1785,
+        "bb_pct": 0.934,
+        "adx": 30.1342,
+        "atr": 0.002,
+        "vol_avg20": 32516.687,
+        "vol_ratio": 0.1434
+      },
+      "rationale": "XTZ/USD: rule-based engine reads SHORT at 87.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3229). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "APT/USD",
+      "exchange": "kraken",
+      "price": 0.3776,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.0,
+        "raw_score": -0.2315,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.007,
+          "ema_trend_score": 0.673,
+          "bollinger_score": -0.786,
+          "volume_score": 0.0,
+          "adx": 48.6588
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.38375,
+        "take_profit": 0.3653,
+        "stop_distance_pct": 1.63,
+        "target_distance_pct": 3.26,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.3782,
+        "high": 0.3782,
+        "low": 0.3769,
+        "close": 0.3776,
+        "volume": 7786.8964,
+        "rsi": 76.2469,
+        "macd": 0.0082,
+        "macd_signal": 0.0068,
+        "macd_diff": 0.0015,
+        "ema20": 0.3627,
+        "ema50": 0.3509,
+        "bb_high": 0.3824,
+        "bb_low": 0.3375,
+        "bb_pct": 0.8928,
+        "adx": 48.6588,
+        "atr": 0.0041,
+        "vol_avg20": 18174.5003,
+        "vol_ratio": 0.4285
+      },
+      "rationale": "APT/USD: rule-based engine reads SHORT at 80.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2315). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "BCN/USD",
+      "exchange": "kraken",
+      "price": 0.0014,
       "signal": {
         "direction": "SHORT",
         "confidence_pct": 84.2,
-        "raw_score": -0.2784,
+        "raw_score": -0.2791,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.767,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.314,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 28.3655
+          "rsi_score": -0.62,
+          "macd_score": 0.0,
+          "ema_trend_score": 0.0,
+          "bollinger_score": -0.616,
+          "volume_score": -0.211,
+          "adx": 31.5404
         }
       },
-      "risk_levels": {
-        "stop_loss": 0.1338,
-        "take_profit": 0.1275,
-        "stop_distance_pct": 1.59,
-        "target_distance_pct": 3.19,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
+      "risk_levels": null,
       "indicators": {
-        "open": 0.1311,
-        "high": 0.1317,
-        "low": 0.1311,
-        "close": 0.1317,
-        "volume": 340863.4849,
-        "rsi": 65.3308,
-        "macd": 0.0012,
-        "macd_signal": 0.0008,
-        "macd_diff": 0.0003,
-        "ema20": 0.1292,
-        "ema50": 0.1272,
-        "bb_high": 0.1324,
-        "bb_low": 0.1244,
-        "bb_pct": 0.9084,
-        "adx": 28.3655,
-        "atr": 0.0014,
-        "vol_avg20": 794933.7222,
-        "vol_ratio": 0.4288
+        "open": 0.0015,
+        "high": 0.0015,
+        "low": 0.0014,
+        "close": 0.0014,
+        "volume": 6337403.5588,
+        "rsi": 62.398,
+        "macd": 0.0,
+        "macd_signal": 0.0,
+        "macd_diff": 0.0,
+        "ema20": 0.0014,
+        "ema50": 0.0014,
+        "bb_high": 0.0015,
+        "bb_low": 0.0013,
+        "bb_pct": 0.8081,
+        "adx": 31.5404,
+        "atr": 0.0,
+        "vol_avg20": 4176955.4293,
+        "vol_ratio": 1.5172
       },
-      "rationale": "ADA/USD: rule-based engine reads SHORT at 84.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2784). [AI explanation unavailable this cycle.]"
+      "rationale": "BCN/USD: rule-based engine reads SHORT at 84.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2791). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "PEPE/USD",
+      "symbol": "SC/USD",
       "exchange": "kraken",
-      "price": 0.0,
+      "price": 0.0006,
       "signal": {
         "direction": "SHORT",
         "confidence_pct": 91.7,
@@ -352,1772 +2648,79 @@
           "ema_trend_score": 0.0,
           "bollinger_score": -1.0,
           "volume_score": 0.0,
-          "adx": 26.443
+          "adx": 39.7326
         }
       },
       "risk_levels": null,
       "indicators": {
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
-        "volume": 16754182889.3268,
-        "rsi": 72.7727,
+        "open": 0.0006,
+        "high": 0.0006,
+        "low": 0.0005,
+        "close": 0.0006,
+        "volume": 4495918.6188,
+        "rsi": 75.8215,
         "macd": 0.0,
         "macd_signal": 0.0,
         "macd_diff": 0.0,
-        "ema20": 0.0,
-        "ema50": 0.0,
-        "bb_high": 0.0,
-        "bb_low": 0.0,
-        "bb_pct": 1.144,
-        "adx": 26.443,
+        "ema20": 0.0005,
+        "ema50": 0.0005,
+        "bb_high": 0.0006,
+        "bb_low": 0.0005,
+        "bb_pct": 0.9643,
+        "adx": 39.7326,
         "atr": 0.0,
-        "vol_avg20": 23950942570.1188,
-        "vol_ratio": 0.6995
+        "vol_avg20": 10060586.0884,
+        "vol_ratio": 0.4469
       },
-      "rationale": "PEPE/USD: rule-based engine reads SHORT at 91.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.4). [AI explanation unavailable this cycle.]"
+      "rationale": "SC/USD: rule-based engine reads SHORT at 91.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.4). [AI explanation unavailable this cycle.]"
     },
     {
-      "symbol": "NIGHT/USD",
+      "symbol": "SYRUP/USD",
       "exchange": "kraken",
-      "price": 0.036,
+      "price": 0.0694,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 84.0,
-        "raw_score": -0.2764,
+        "confidence_pct": 83.5,
+        "raw_score": -0.2698,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.735,
+          "rsi_score": -0.885,
           "macd_score": 0.001,
-          "ema_trend_score": 0.116,
-          "bollinger_score": -0.774,
+          "ema_trend_score": 0.332,
+          "bollinger_score": -0.768,
           "volume_score": 0.0,
-          "adx": 25.2646
+          "adx": 25.4957
         }
       },
       "risk_levels": {
-        "stop_loss": 0.0369,
-        "take_profit": 0.0342,
-        "stop_distance_pct": 2.5,
-        "target_distance_pct": 5.0,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0359,
-        "high": 0.036,
-        "low": 0.0358,
-        "close": 0.036,
-        "volume": 672142.0199,
-        "rsi": 64.7098,
-        "macd": 0.0003,
-        "macd_signal": 0.0001,
-        "macd_diff": 0.0003,
-        "ema20": 0.0347,
-        "ema50": 0.0345,
-        "bb_high": 0.0365,
-        "bb_low": 0.0324,
-        "bb_pct": 0.887,
-        "adx": 25.2646,
-        "atr": 0.0006,
-        "vol_avg20": 3121243.5667,
-        "vol_ratio": 0.2153
-      },
-      "rationale": "NIGHT/USD: rule-based engine reads SHORT at 84.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2764). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ENA/USD",
-      "exchange": "kraken",
-      "price": 0.1215,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 77.9,
-        "raw_score": -0.2099,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.735,
-          "macd_score": 0.003,
-          "ema_trend_score": 0.616,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 33.535
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.1248,
-        "take_profit": 0.1149,
-        "stop_distance_pct": 2.72,
-        "target_distance_pct": 5.43,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.1203,
-        "high": 0.1215,
-        "low": 0.1202,
-        "close": 0.1215,
-        "volume": 477931.466,
-        "rsi": 64.692,
-        "macd": 0.0017,
-        "macd_signal": 0.0012,
-        "macd_diff": 0.0005,
-        "ema20": 0.1172,
-        "ema50": 0.1137,
-        "bb_high": 0.1216,
-        "bb_low": 0.1109,
-        "bb_pct": 0.9864,
-        "adx": 33.535,
-        "atr": 0.0022,
-        "vol_avg20": 649214.2985,
-        "vol_ratio": 0.7362
-      },
-      "rationale": "ENA/USD: rule-based engine reads SHORT at 77.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2099). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "DGAI/USD",
-      "exchange": "kraken",
-      "price": 0.7764,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 84.7,
-        "raw_score": 0.2854,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 1.0,
-          "macd_score": -0.01,
-          "ema_trend_score": -0.247,
-          "bollinger_score": 0.583,
-          "volume_score": 0.0,
-          "adx": 38.5706
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.7653,
-        "take_profit": 0.7986,
-        "stop_distance_pct": 1.43,
-        "target_distance_pct": 2.86,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.7768,
-        "high": 0.779,
-        "low": 0.7758,
-        "close": 0.7764,
-        "volume": 20892.3335,
-        "rsi": 28.6991,
-        "macd": -0.0101,
-        "macd_signal": -0.008,
-        "macd_diff": -0.0021,
-        "ema20": 0.7915,
-        "ema50": 0.8014,
-        "bb_high": 0.83,
-        "bb_low": 0.7623,
-        "bb_pct": 0.2084,
-        "adx": 38.5706,
-        "atr": 0.0074,
-        "vol_avg20": 95692.9377,
-        "vol_ratio": 0.2183
-      },
-      "rationale": "DGAI/USD: rule-based engine reads LONG at 84.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2854). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "PUMP/USD",
-      "exchange": "kraken",
-      "price": 0.0028,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 75.9,
-        "raw_score": -0.1914,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.769,
-          "bollinger_score": -0.635,
-          "volume_score": 0.0,
-          "adx": 48.503
-        }
-      },
-      "risk_levels": null,
-      "indicators": {
-        "open": 0.0027,
-        "high": 0.0028,
-        "low": 0.0027,
-        "close": 0.0028,
-        "volume": 2237533.1971,
-        "rsi": 70.6994,
-        "macd": 0.0001,
-        "macd_signal": 0.0,
-        "macd_diff": 0.0,
-        "ema20": 0.0027,
-        "ema50": 0.0026,
-        "bb_high": 0.0028,
-        "bb_low": 0.0025,
-        "bb_pct": 0.8174,
-        "adx": 48.503,
-        "atr": 0.0,
-        "vol_avg20": 33318302.5214,
-        "vol_ratio": 0.0672
-      },
-      "rationale": "PUMP/USD: rule-based engine reads SHORT at 75.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1914). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "EURC/USD",
-      "exchange": "kraken",
-      "price": 1.0668,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 84.2,
-        "raw_score": 0.2783,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 0.8,
-          "macd_score": -0.001,
-          "ema_trend_score": -0.024,
-          "bollinger_score": 0.557,
-          "volume_score": 0.0,
-          "adx": 26.7361
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 1.06515,
-        "take_profit": 1.0701,
-        "stop_distance_pct": 0.15,
-        "target_distance_pct": 0.31,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 1.0668,
-        "high": 1.0669,
-        "low": 1.0666,
-        "close": 1.0668,
-        "volume": 23358.4136,
-        "rsi": 34.0009,
-        "macd": -0.0012,
-        "macd_signal": -0.0009,
-        "macd_diff": -0.0003,
-        "ema20": 1.0688,
-        "ema50": 1.0701,
-        "bb_high": 1.0741,
-        "bb_low": 1.0647,
-        "bb_pct": 0.2216,
-        "adx": 26.7361,
-        "atr": 0.0011,
-        "vol_avg20": 76329.8869,
-        "vol_ratio": 0.306
-      },
-      "rationale": "EURC/USD: rule-based engine reads LONG at 84.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2783). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "DOGE/USD",
-      "exchange": "kraken",
-      "price": 0.048,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 85.7,
-        "raw_score": -0.2978,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.99,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.302,
-          "bollinger_score": -0.74,
-          "volume_score": 0.0,
-          "adx": 30.2373
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.04875,
-        "take_profit": 0.0465,
-        "stop_distance_pct": 1.56,
-        "target_distance_pct": 3.12,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0479,
-        "high": 0.0481,
-        "low": 0.0479,
-        "close": 0.048,
-        "volume": 862702.3705,
-        "rsi": 69.8098,
-        "macd": 0.0006,
-        "macd_signal": 0.0004,
-        "macd_diff": 0.0002,
-        "ema20": 0.047,
-        "ema50": 0.0463,
-        "bb_high": 0.0485,
-        "bb_low": 0.0448,
-        "bb_pct": 0.8698,
-        "adx": 30.2373,
-        "atr": 0.0005,
-        "vol_avg20": 1648319.8311,
-        "vol_ratio": 0.5234
-      },
-      "rationale": "DOGE/USD: rule-based engine reads SHORT at 85.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2978). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "UNI/USD",
-      "exchange": "kraken",
-      "price": 4.3795,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 81.5,
-        "raw_score": -0.2471,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.162,
-          "ema_trend_score": 0.563,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 34.7696
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 4.47415,
-        "take_profit": 4.1902,
-        "stop_distance_pct": 2.16,
-        "target_distance_pct": 4.32,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 4.3497,
-        "high": 4.3857,
-        "low": 4.3497,
-        "close": 4.3795,
-        "volume": 17391.2366,
-        "rsi": 72.8611,
-        "macd": 0.0976,
-        "macd_signal": 0.0654,
-        "macd_diff": 0.0323,
-        "ema20": 4.1843,
-        "ema50": 4.0698,
-        "bb_high": 4.4347,
-        "bb_low": 3.8225,
-        "bb_pct": 0.9098,
-        "adx": 34.7696,
-        "atr": 0.0631,
-        "vol_avg20": 16686.0773,
-        "vol_ratio": 1.0423
-      },
-      "rationale": "UNI/USD: rule-based engine reads SHORT at 81.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2471). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "AAVE/USD",
-      "exchange": "kraken",
-      "price": 98.24,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 78.2,
-        "raw_score": -0.213,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 1.0,
-          "ema_trend_score": 0.435,
-          "bollinger_score": -1.0,
-          "volume_score": -1.0,
-          "adx": 29.7367
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 100.15445,
-        "take_profit": 94.4111,
+        "stop_loss": 0.07075,
+        "take_profit": 0.0667,
         "stop_distance_pct": 1.95,
-        "target_distance_pct": 3.9,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 96.32,
-        "high": 98.56,
-        "low": 96.32,
-        "close": 98.24,
-        "volume": 2803.1865,
-        "rsi": 71.1526,
-        "macd": 1.3788,
-        "macd_signal": 0.9915,
-        "macd_diff": 0.3873,
-        "ema20": 94.5622,
-        "ema50": 92.5498,
-        "bb_high": 97.9888,
-        "bb_low": 89.7822,
-        "bb_pct": 1.0306,
-        "adx": 29.7367,
-        "atr": 1.2763,
-        "vol_avg20": 658.7184,
-        "vol_ratio": 4.2555
-      },
-      "rationale": "AAVE/USD: rule-based engine reads SHORT at 78.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.213). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "AVAX/USD",
-      "exchange": "kraken",
-      "price": 6.075,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 82.7,
-        "raw_score": -0.2602,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.841,
-          "macd_score": 0.059,
-          "ema_trend_score": 0.265,
-          "bollinger_score": -0.784,
-          "volume_score": 0.0,
-          "adx": 28.35
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 6.15315,
-        "take_profit": 5.9187,
-        "stop_distance_pct": 1.29,
-        "target_distance_pct": 2.57,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 6.052,
-        "high": 6.079,
-        "low": 6.05,
-        "close": 6.075,
-        "volume": 4712.5742,
-        "rsi": 66.8273,
-        "macd": 0.0439,
-        "macd_signal": 0.0321,
-        "macd_diff": 0.0118,
-        "ema20": 5.9847,
-        "ema50": 5.9064,
-        "bb_high": 6.1077,
-        "bb_low": 5.8049,
-        "bb_pct": 0.8921,
-        "adx": 28.35,
-        "atr": 0.0521,
-        "vol_avg20": 9722.7412,
-        "vol_ratio": 0.4847
-      },
-      "rationale": "AVAX/USD: rule-based engine reads SHORT at 82.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2602). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "WLD/USD",
-      "exchange": "kraken",
-      "price": 0.2366,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 76.9,
-        "raw_score": -0.2007,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.831,
-          "macd_score": 0.003,
-          "ema_trend_score": 0.781,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 35.5778
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.2429,
-        "take_profit": 0.224,
-        "stop_distance_pct": 2.66,
-        "target_distance_pct": 5.33,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2346,
-        "high": 0.2369,
-        "low": 0.2345,
-        "close": 0.2366,
-        "volume": 92483.9778,
-        "rsi": 66.6217,
-        "macd": 0.0045,
-        "macd_signal": 0.0038,
-        "macd_diff": 0.0006,
-        "ema20": 0.2287,
-        "ema50": 0.2201,
-        "bb_high": 0.2386,
-        "bb_low": 0.2162,
-        "bb_pct": 0.9112,
-        "adx": 35.5778,
-        "atr": 0.0042,
-        "vol_avg20": 146508.8698,
-        "vol_ratio": 0.6313
-      },
-      "rationale": "WLD/USD: rule-based engine reads SHORT at 76.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2007). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "STRK/USD",
-      "exchange": "kraken",
-      "price": 0.0448,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 80.8,
-        "raw_score": -0.2393,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.826,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.427,
-          "bollinger_score": -0.789,
-          "volume_score": 0.0,
-          "adx": 27.0307
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.04615,
-        "take_profit": 0.0421,
-        "stop_distance_pct": 3.01,
-        "target_distance_pct": 6.03,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0442,
-        "high": 0.0449,
-        "low": 0.0442,
-        "close": 0.0448,
-        "volume": 225625.5902,
-        "rsi": 66.5219,
-        "macd": 0.0008,
-        "macd_signal": 0.0006,
-        "macd_diff": 0.0002,
-        "ema20": 0.0431,
-        "ema50": 0.0422,
-        "bb_high": 0.0453,
-        "bb_low": 0.0401,
-        "bb_pct": 0.8946,
-        "adx": 27.0307,
-        "atr": 0.0009,
-        "vol_avg20": 768632.7159,
-        "vol_ratio": 0.2935
-      },
-      "rationale": "STRK/USD: rule-based engine reads SHORT at 80.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2393). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "AUT/USD",
-      "exchange": "kraken",
-      "price": 3637.1,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 75.0,
-        "raw_score": 0.1831,
-        "trend_strength": "choppy",
-        "breakdown": {
-          "rsi_score": 0.243,
-          "macd_score": 1.0,
-          "ema_trend_score": -0.048,
-          "bollinger_score": 0.027,
-          "volume_score": 0.0,
-          "adx": 15.7762
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 3623.48045,
-        "take_profit": 3664.3391,
-        "stop_distance_pct": 0.37,
-        "target_distance_pct": 0.75,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 3637.8,
-        "high": 3637.8,
-        "low": 3637.1,
-        "close": 3637.1,
-        "volume": 0.0125,
-        "rsi": 45.1431,
-        "macd": -5.5661,
-        "macd_signal": -6.932,
-        "macd_diff": 1.3659,
-        "ema20": 3640.8075,
-        "ema50": 3649.6235,
-        "bb_high": 3658.5357,
-        "bb_low": 3616.7943,
-        "bb_pct": 0.4865,
-        "adx": 15.7762,
-        "atr": 9.0797,
-        "vol_avg20": 3.5684,
-        "vol_ratio": 0.0035
-      },
-      "rationale": "AUT/USD: rule-based engine reads LONG at 75.0% confidence in a choppy market (RSI/MACD/EMA/Bollinger/volume composite score 0.1831). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ARB/USD",
-      "exchange": "kraken",
-      "price": 0.1098,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 76.6,
-        "raw_score": -0.1975,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.709,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.438,
-          "bollinger_score": -0.722,
-          "volume_score": 0.0,
-          "adx": 27.5164
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.1119,
-        "take_profit": 0.1056,
-        "stop_distance_pct": 1.91,
-        "target_distance_pct": 3.83,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.1093,
-        "high": 0.1098,
-        "low": 0.1091,
-        "close": 0.1098,
-        "volume": 110400.1028,
-        "rsi": 64.1726,
-        "macd": 0.0014,
-        "macd_signal": 0.0011,
-        "macd_diff": 0.0003,
-        "ema20": 0.1074,
-        "ema50": 0.1051,
-        "bb_high": 0.111,
-        "bb_low": 0.1025,
-        "bb_pct": 0.861,
-        "adx": 27.5164,
-        "atr": 0.0014,
-        "vol_avg20": 301254.6143,
-        "vol_ratio": 0.3665
-      },
-      "rationale": "ARB/USD: rule-based engine reads SHORT at 76.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1975). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ONDO/USD",
-      "exchange": "kraken",
-      "price": 0.2181,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 84.6,
-        "raw_score": -0.2842,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.939,
-          "macd_score": 0.005,
-          "ema_trend_score": 0.297,
-          "bollinger_score": -0.734,
-          "volume_score": 0.0,
-          "adx": 33.8256
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.222,
-        "take_profit": 0.2103,
-        "stop_distance_pct": 1.79,
-        "target_distance_pct": 3.58,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2171,
-        "high": 0.2181,
-        "low": 0.2171,
-        "close": 0.2181,
-        "volume": 19964.4097,
-        "rsi": 68.7743,
-        "macd": 0.0028,
-        "macd_signal": 0.0018,
-        "macd_diff": 0.001,
-        "ema20": 0.2122,
-        "ema50": 0.2091,
-        "bb_high": 0.2211,
-        "bb_low": 0.199,
-        "bb_pct": 0.8669,
-        "adx": 33.8256,
-        "atr": 0.0026,
-        "vol_avg20": 105699.3277,
-        "vol_ratio": 0.1889
-      },
-      "rationale": "ONDO/USD: rule-based engine reads SHORT at 84.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2842). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "FET/USD",
-      "exchange": "kraken",
-      "price": 0.0868,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 77.2,
-        "raw_score": 0.203,
-        "trend_strength": "choppy",
-        "breakdown": {
-          "rsi_score": 0.61,
-          "macd_score": -0.002,
-          "ema_trend_score": 0.182,
-          "bollinger_score": 1.0,
-          "volume_score": 0.0,
-          "adx": 16.8908
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.08485,
-        "take_profit": 0.0907,
-        "stop_distance_pct": 2.25,
-        "target_distance_pct": 4.49,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0868,
-        "high": 0.0871,
-        "low": 0.0864,
-        "close": 0.0868,
-        "volume": 56449.3284,
-        "rsi": 37.8061,
-        "macd": -0.0004,
-        "macd_signal": 0.0001,
-        "macd_diff": -0.0004,
-        "ema20": 0.0887,
-        "ema50": 0.0879,
-        "bb_high": 0.0912,
-        "bb_low": 0.0869,
-        "bb_pct": -0.0192,
-        "adx": 16.8908,
-        "atr": 0.0013,
-        "vol_avg20": 246761.4068,
-        "vol_ratio": 0.2288
-      },
-      "rationale": "FET/USD: rule-based engine reads LONG at 77.2% confidence in a choppy market (RSI/MACD/EMA/Bollinger/volume composite score 0.203). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "GRASS/USD",
-      "exchange": "kraken",
-      "price": 0.3181,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 75.4,
-        "raw_score": -0.1864,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.786,
-          "macd_score": 0.008,
-          "ema_trend_score": 0.45,
-          "bollinger_score": -0.545,
-          "volume_score": 0.0,
-          "adx": 34.0379
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.3259,
-        "take_profit": 0.3025,
-        "stop_distance_pct": 2.45,
-        "target_distance_pct": 4.9,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.3166,
-        "high": 0.3181,
-        "low": 0.3162,
-        "close": 0.3181,
-        "volume": 485.8651,
-        "rsi": 65.7289,
-        "macd": 0.0063,
-        "macd_signal": 0.0047,
-        "macd_diff": 0.0016,
-        "ema20": 0.309,
-        "ema50": 0.3022,
-        "bb_high": 0.3292,
-        "bb_low": 0.2805,
-        "bb_pct": 0.7725,
-        "adx": 34.0379,
-        "atr": 0.0052,
-        "vol_avg20": 70656.6275,
-        "vol_ratio": 0.0069
-      },
-      "rationale": "GRASS/USD: rule-based engine reads SHORT at 75.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1864). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "FIL/USD",
-      "exchange": "kraken",
-      "price": 0.466,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 82.6,
-        "raw_score": -0.2595,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.019,
-          "ema_trend_score": 0.679,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 36.0449
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.4768,
-        "take_profit": 0.4444,
-        "stop_distance_pct": 2.32,
-        "target_distance_pct": 4.64,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.465,
-        "high": 0.4674,
-        "low": 0.4647,
-        "close": 0.466,
-        "volume": 2213.9189,
-        "rsi": 75.736,
-        "macd": 0.0102,
-        "macd_signal": 0.0065,
-        "macd_diff": 0.0037,
-        "ema20": 0.4445,
-        "ema50": 0.4299,
-        "bb_high": 0.4709,
-        "bb_low": 0.4052,
-        "bb_pct": 0.9254,
-        "adx": 36.0449,
-        "atr": 0.0072,
-        "vol_avg20": 46505.8557,
-        "vol_ratio": 0.0476
-      },
-      "rationale": "FIL/USD: rule-based engine reads SHORT at 82.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2595). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "VIRTUAL/USD",
-      "exchange": "kraken",
-      "price": 0.3163,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 77.2,
-        "raw_score": -0.203,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.02,
-          "ema_trend_score": 0.96,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 44.2276
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.32515,
-        "take_profit": 0.2986,
-        "stop_distance_pct": 2.8,
-        "target_distance_pct": 5.6,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.3151,
-        "high": 0.3195,
-        "low": 0.3122,
-        "close": 0.3163,
-        "volume": 49150.319,
-        "rsi": 88.2495,
-        "macd": 0.0116,
-        "macd_signal": 0.0076,
-        "macd_diff": 0.004,
-        "ema20": 0.2904,
-        "ema50": 0.2771,
-        "bb_high": 0.3188,
-        "bb_low": 0.2495,
-        "bb_pct": 0.9635,
-        "adx": 44.2276,
-        "atr": 0.0059,
-        "vol_avg20": 67402.9558,
-        "vol_ratio": 0.7292
-      },
-      "rationale": "VIRTUAL/USD: rule-based engine reads SHORT at 77.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.203). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "GALA/USD",
-      "exchange": "kraken",
-      "price": 0.001,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 91.7,
-        "raw_score": 0.4,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 1.0,
-          "macd_score": -0.0,
-          "ema_trend_score": 0.0,
-          "bollinger_score": 1.0,
-          "volume_score": 0.0,
-          "adx": 38.181
-        }
-      },
-      "risk_levels": null,
-      "indicators": {
-        "open": 0.001,
-        "high": 0.001,
-        "low": 0.001,
-        "close": 0.001,
-        "volume": 903053.4483,
-        "rsi": 26.2358,
-        "macd": -0.0,
-        "macd_signal": -0.0,
-        "macd_diff": -0.0,
-        "ema20": 0.0011,
-        "ema50": 0.0011,
-        "bb_high": 0.0012,
-        "bb_low": 0.001,
-        "bb_pct": 0.0577,
-        "adx": 38.181,
-        "atr": 0.0,
-        "vol_avg20": 17259736.0503,
-        "vol_ratio": 0.0523
-      },
-      "rationale": "GALA/USD: rule-based engine reads LONG at 91.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.4). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "VELO/USD",
-      "exchange": "kraken",
-      "price": 0.0017,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 81.2,
-        "raw_score": -0.2443,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 0.017,
-          "macd_score": 0.0,
-          "ema_trend_score": -1.0,
-          "bollinger_score": -0.323,
-          "volume_score": 0.0,
-          "adx": 31.9591
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.00185,
-        "take_profit": 0.0014,
-        "stop_distance_pct": 8.82,
-        "target_distance_pct": 17.65,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0017,
-        "high": 0.0017,
-        "low": 0.0017,
-        "close": 0.0017,
-        "volume": 986287.6362,
-        "rsi": 49.6595,
-        "macd": -0.0,
-        "macd_signal": -0.0,
-        "macd_diff": 0.0,
-        "ema20": 0.0016,
-        "ema50": 0.0017,
-        "bb_high": 0.0018,
-        "bb_low": 0.0014,
-        "bb_pct": 0.6617,
-        "adx": 31.9591,
-        "atr": 0.0001,
-        "vol_avg20": 7496881.221,
-        "vol_ratio": 0.1316
-      },
-      "rationale": "VELO/USD: rule-based engine reads SHORT at 81.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2443). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "STX/USD",
-      "exchange": "kraken",
-      "price": 0.1986,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 80.0,
-        "raw_score": -0.231,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.004,
-          "ema_trend_score": 0.637,
-          "bollinger_score": -0.728,
-          "volume_score": 0.0,
-          "adx": 39.4611
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.2037,
-        "take_profit": 0.1884,
-        "stop_distance_pct": 2.57,
-        "target_distance_pct": 5.14,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.198,
-        "high": 0.199,
-        "low": 0.198,
-        "close": 0.1986,
-        "volume": 17120.4428,
-        "rsi": 70.597,
-        "macd": 0.0049,
-        "macd_signal": 0.0042,
-        "macd_diff": 0.0007,
-        "ema20": 0.1912,
-        "ema50": 0.1853,
-        "bb_high": 0.2018,
-        "bb_low": 0.1784,
-        "bb_pct": 0.864,
-        "adx": 39.4611,
-        "atr": 0.0034,
-        "vol_avg20": 67099.6023,
-        "vol_ratio": 0.2551
-      },
-      "rationale": "STX/USD: rule-based engine reads SHORT at 80.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.231). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ATOM/USD",
-      "exchange": "kraken",
-      "price": 0.9561,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 77.1,
-        "raw_score": -0.2022,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.541,
-          "macd_score": 0.013,
-          "ema_trend_score": 0.132,
-          "bollinger_score": -0.643,
-          "volume_score": 0.0,
-          "adx": 26.9205
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.9702,
-        "take_profit": 0.9279,
-        "stop_distance_pct": 1.47,
-        "target_distance_pct": 2.95,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.9572,
-        "high": 0.9593,
-        "low": 0.9548,
-        "close": 0.9561,
-        "volume": 3881.9447,
-        "rsi": 60.8261,
-        "macd": 0.0068,
-        "macd_signal": 0.0043,
-        "macd_diff": 0.0025,
-        "ema20": 0.9442,
-        "ema50": 0.938,
-        "bb_high": 0.9658,
-        "bb_low": 0.9112,
-        "bb_pct": 0.8215,
-        "adx": 26.9205,
-        "atr": 0.0094,
-        "vol_avg20": 16780.1458,
-        "vol_ratio": 0.2313
-      },
-      "rationale": "ATOM/USD: rule-based engine reads SHORT at 77.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2022). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "JUP/USD",
-      "exchange": "kraken",
-      "price": 0.2006,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 75.5,
-        "raw_score": -0.1872,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.671,
-          "macd_score": 0.002,
-          "ema_trend_score": 0.329,
-          "bollinger_score": -0.573,
-          "volume_score": 0.0,
-          "adx": 28.4266
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.2039,
-        "take_profit": 0.194,
-        "stop_distance_pct": 1.65,
-        "target_distance_pct": 3.29,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2001,
-        "high": 0.2009,
-        "low": 0.2001,
-        "close": 0.2006,
-        "volume": 19665.7199,
-        "rsi": 63.4188,
-        "macd": 0.0021,
-        "macd_signal": 0.0017,
-        "macd_diff": 0.0004,
-        "ema20": 0.1975,
-        "ema50": 0.1943,
-        "bb_high": 0.2041,
-        "bb_low": 0.188,
-        "bb_pct": 0.7863,
-        "adx": 28.4266,
-        "atr": 0.0022,
-        "vol_avg20": 55496.9018,
-        "vol_ratio": 0.3544
-      },
-      "rationale": "JUP/USD: rule-based engine reads SHORT at 75.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1872). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ORCA/USD",
-      "exchange": "kraken",
-      "price": 1.002,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 84.0,
-        "raw_score": -0.2763,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.017,
-          "ema_trend_score": 0.33,
-          "bollinger_score": -0.644,
-          "volume_score": 0.0,
-          "adx": 34.9925
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 1.0122,
-        "take_profit": 0.9816,
-        "stop_distance_pct": 1.02,
-        "target_distance_pct": 2.04,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 1.002,
-        "high": 1.002,
-        "low": 1.002,
-        "close": 1.002,
-        "volume": 108.1236,
-        "rsi": 70.9669,
-        "macd": 0.0136,
-        "macd_signal": 0.0102,
-        "macd_diff": 0.0034,
-        "ema20": 0.9801,
-        "ema50": 0.9642,
-        "bb_high": 1.0185,
-        "bb_low": 0.926,
-        "bb_pct": 0.8218,
-        "adx": 34.9925,
-        "atr": 0.0068,
-        "vol_avg20": 11788.6849,
-        "vol_ratio": 0.0092
-      },
-      "rationale": "ORCA/USD: rule-based engine reads SHORT at 84.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2763). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "SHIB/USD",
-      "exchange": "kraken",
-      "price": 0.0,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 78.7,
-        "raw_score": -0.2181,
-        "trend_strength": "moderate",
-        "breakdown": {
-          "rsi_score": -0.581,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.0,
-          "bollinger_score": -0.742,
-          "volume_score": 0.0,
-          "adx": 24.2806
-        }
-      },
-      "risk_levels": null,
-      "indicators": {
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
-        "volume": 664071116.5361,
-        "rsi": 61.6275,
-        "macd": 0.0,
-        "macd_signal": 0.0,
-        "macd_diff": 0.0,
-        "ema20": 0.0,
-        "ema50": 0.0,
-        "bb_high": 0.0,
-        "bb_low": 0.0,
-        "bb_pct": 0.8709,
-        "adx": 24.2806,
-        "atr": 0.0,
-        "vol_avg20": 2315907241.8141,
-        "vol_ratio": 0.2867
-      },
-      "rationale": "SHIB/USD: rule-based engine reads SHORT at 78.7% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2181). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ANTS/USD",
-      "exchange": "kraken",
-      "price": 0.3378,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 75.9,
-        "raw_score": -0.191,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.036,
-          "ema_trend_score": 1.0,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 56.144
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.35025,
-        "take_profit": 0.3129,
-        "stop_distance_pct": 3.69,
-        "target_distance_pct": 7.37,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.3388,
-        "high": 0.3388,
-        "low": 0.3366,
-        "close": 0.3378,
-        "volume": 2047.5879,
-        "rsi": 89.552,
-        "macd": 0.0233,
-        "macd_signal": 0.0161,
-        "macd_diff": 0.0072,
-        "ema20": 0.2854,
-        "ema50": 0.2613,
-        "bb_high": 0.3395,
-        "bb_low": 0.2138,
-        "bb_pct": 0.9867,
-        "adx": 56.144,
-        "atr": 0.0083,
-        "vol_avg20": 33072.6069,
-        "vol_ratio": 0.0619
-      },
-      "rationale": "ANTS/USD: rule-based engine reads SHORT at 75.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.191). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "MOG/USD",
-      "exchange": "kraken",
-      "price": 0.0,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 84.0,
-        "raw_score": -0.2759,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.748,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.0,
-          "bollinger_score": -0.592,
-          "volume_score": 0.0,
-          "adx": 33.9826
-        }
-      },
-      "risk_levels": null,
-      "indicators": {
-        "open": 0.0,
-        "high": 0.0,
-        "low": 0.0,
-        "close": 0.0,
-        "volume": 30033997524.2717,
-        "rsi": 64.9689,
-        "macd": 0.0,
-        "macd_signal": 0.0,
-        "macd_diff": 0.0,
-        "ema20": 0.0,
-        "ema50": 0.0,
-        "bb_high": 0.0,
-        "bb_low": 0.0,
-        "bb_pct": 0.7959,
-        "adx": 33.9826,
-        "atr": 0.0,
-        "vol_avg20": 104245364994.9406,
-        "vol_ratio": 0.2881
-      },
-      "rationale": "MOG/USD: rule-based engine reads SHORT at 84.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2759). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "AERO/USD",
-      "exchange": "kraken",
-      "price": 0.3783,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 83.8,
-        "raw_score": -0.2733,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.006,
-          "ema_trend_score": 0.625,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 41.3957
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.38595,
-        "take_profit": 0.363,
-        "stop_distance_pct": 2.02,
-        "target_distance_pct": 4.04,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.3756,
-        "high": 0.3783,
-        "low": 0.3756,
-        "close": 0.3783,
-        "volume": 319.4032,
-        "rsi": 75.0303,
-        "macd": 0.0069,
-        "macd_signal": 0.0056,
-        "macd_diff": 0.0013,
-        "ema20": 0.3628,
-        "ema50": 0.3518,
-        "bb_high": 0.3765,
-        "bb_low": 0.3458,
-        "bb_pct": 1.0582,
-        "adx": 41.3957,
-        "atr": 0.0051,
-        "vol_avg20": 22323.8156,
-        "vol_ratio": 0.0143
-      },
-      "rationale": "AERO/USD: rule-based engine reads SHORT at 83.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2733). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ASTER/USD",
-      "exchange": "kraken",
-      "price": 0.4066,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 87.5,
-        "raw_score": -0.3241,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.837,
-          "macd_score": 0.004,
-          "ema_trend_score": 0.171,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 26.8848
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.4108,
-        "take_profit": 0.3982,
-        "stop_distance_pct": 1.03,
-        "target_distance_pct": 2.07,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.4055,
-        "high": 0.4066,
-        "low": 0.4052,
-        "close": 0.4066,
-        "volume": 2811.0042,
-        "rsi": 66.7347,
-        "macd": 0.0025,
-        "macd_signal": 0.0018,
-        "macd_diff": 0.0007,
-        "ema20": 0.4013,
-        "ema50": 0.3979,
-        "bb_high": 0.4076,
-        "bb_low": 0.3925,
-        "bb_pct": 0.9336,
-        "adx": 26.8848,
-        "atr": 0.0028,
-        "vol_avg20": 18119.4566,
-        "vol_ratio": 0.1551
-      },
-      "rationale": "ASTER/USD: rule-based engine reads SHORT at 87.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3241). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "RAY/USD",
-      "exchange": "kraken",
-      "price": 1.287,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 75.3,
-        "raw_score": -0.1858,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -1.0,
-          "macd_score": 0.019,
-          "ema_trend_score": 0.78,
-          "bollinger_score": -0.644,
-          "volume_score": 0.0,
-          "adx": 51.1996
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 1.31025,
-        "take_profit": 1.2405,
-        "stop_distance_pct": 1.81,
-        "target_distance_pct": 3.61,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 1.288,
-        "high": 1.289,
-        "low": 1.287,
-        "close": 1.287,
-        "volume": 1471.6604,
-        "rsi": 70.3603,
-        "macd": 0.0284,
-        "macd_signal": 0.0246,
-        "macd_diff": 0.0038,
-        "ema20": 1.2493,
-        "ema50": 1.2024,
-        "bb_high": 1.3133,
-        "bb_low": 1.1655,
-        "bb_pct": 0.8219,
-        "adx": 51.1996,
-        "atr": 0.0155,
-        "vol_avg20": 5853.6116,
-        "vol_ratio": 0.2514
-      },
-      "rationale": "RAY/USD: rule-based engine reads SHORT at 75.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1858). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "MNT/USD",
-      "exchange": "kraken",
-      "price": 0.1999,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 78.8,
-        "raw_score": -0.2191,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.295,
-          "macd_score": 0.006,
-          "ema_trend_score": -0.181,
-          "bollinger_score": -0.736,
-          "volume_score": 0.0,
-          "adx": 29.6905
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.20665,
-        "take_profit": 0.1864,
-        "stop_distance_pct": 3.38,
-        "target_distance_pct": 6.75,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.1995,
-        "high": 0.201,
-        "low": 0.1995,
-        "close": 0.1999,
-        "volume": 630.0238,
-        "rsi": 55.8981,
-        "macd": 0.0005,
-        "macd_signal": -0.0006,
-        "macd_diff": 0.0011,
-        "ema20": 0.1966,
-        "ema50": 0.1984,
-        "bb_high": 0.2019,
-        "bb_low": 0.1869,
-        "bb_pct": 0.8681,
-        "adx": 29.6905,
-        "atr": 0.0045,
-        "vol_avg20": 20234.1764,
-        "vol_ratio": 0.0311
-      },
-      "rationale": "MNT/USD: rule-based engine reads SHORT at 78.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2191). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "SPX/USD",
-      "exchange": "kraken",
-      "price": 0.2545,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 80.7,
-        "raw_score": -0.2385,
-        "trend_strength": "moderate",
-        "breakdown": {
-          "rsi_score": -0.791,
-          "macd_score": 0.005,
-          "ema_trend_score": 0.33,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 24.9472
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.2596,
-        "take_profit": 0.2443,
-        "stop_distance_pct": 2.0,
-        "target_distance_pct": 4.01,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2516,
-        "high": 0.2547,
-        "low": 0.2516,
-        "close": 0.2545,
-        "volume": 15194.2573,
-        "rsi": 65.8281,
-        "macd": 0.0035,
-        "macd_signal": 0.0024,
-        "macd_diff": 0.001,
-        "ema20": 0.2464,
-        "ema50": 0.2424,
-        "bb_high": 0.2552,
-        "bb_low": 0.2351,
-        "bb_pct": 0.9644,
-        "adx": 24.9472,
-        "atr": 0.0034,
-        "vol_avg20": 30501.6261,
-        "vol_ratio": 0.4981
-      },
-      "rationale": "SPX/USD: rule-based engine reads SHORT at 80.7% confidence in a moderate market (RSI/MACD/EMA/Bollinger/volume composite score -0.2385). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "POND/USD",
-      "exchange": "kraken",
-      "price": 0.0008,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 79.8,
-        "raw_score": -0.2285,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.495,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.0,
-          "bollinger_score": -0.698,
-          "volume_score": 0.0,
-          "adx": 59.6921
-        }
-      },
-      "risk_levels": null,
-      "indicators": {
-        "open": 0.0008,
-        "high": 0.0008,
-        "low": 0.0008,
-        "close": 0.0008,
-        "volume": 128500.9441,
-        "rsi": 59.9031,
-        "macd": 0.0,
-        "macd_signal": 0.0,
-        "macd_diff": 0.0,
-        "ema20": 0.0008,
-        "ema50": 0.0008,
-        "bb_high": 0.0009,
-        "bb_low": 0.0008,
-        "bb_pct": 0.849,
-        "adx": 59.6921,
-        "atr": 0.0,
-        "vol_avg20": 9566403.5771,
-        "vol_ratio": 0.0134
-      },
-      "rationale": "POND/USD: rule-based engine reads SHORT at 79.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2285). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "GENIUS/USD",
-      "exchange": "kraken",
-      "price": 0.248,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 90.1,
-        "raw_score": 0.3681,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 1.0,
-          "macd_score": -0.028,
-          "ema_trend_score": -0.124,
-          "bollinger_score": 1.0,
-          "volume_score": 0.0,
-          "adx": 42.3124
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.23735,
-        "take_profit": 0.2693,
-        "stop_distance_pct": 4.29,
-        "target_distance_pct": 8.59,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2475,
-        "high": 0.2482,
-        "low": 0.2474,
-        "close": 0.248,
-        "volume": 3949.8304,
-        "rsi": 29.1818,
-        "macd": -0.0089,
-        "macd_signal": -0.0033,
-        "macd_diff": -0.0056,
-        "ema20": 0.2718,
-        "ema50": 0.2735,
-        "bb_high": 0.3183,
-        "bb_low": 0.2419,
-        "bb_pct": 0.0803,
-        "adx": 42.3124,
-        "atr": 0.0071,
-        "vol_avg20": 23325.8988,
-        "vol_ratio": 0.1693
-      },
-      "rationale": "GENIUS/USD: rule-based engine reads LONG at 90.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.3681). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "AKT/USD",
-      "exchange": "kraken",
-      "price": 0.3779,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 76.8,
-        "raw_score": -0.1997,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.446,
-          "macd_score": 0.009,
-          "ema_trend_score": 0.092,
-          "bollinger_score": -0.725,
-          "volume_score": 0.0,
-          "adx": 25.9596
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.38525,
-        "take_profit": 0.3632,
-        "stop_distance_pct": 1.94,
         "target_distance_pct": 3.89,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 0.378,
-        "high": 0.378,
-        "low": 0.3776,
-        "close": 0.3779,
-        "volume": 676.3318,
-        "rsi": 58.9244,
-        "macd": 0.0013,
-        "macd_signal": -0.0004,
-        "macd_diff": 0.0018,
-        "ema20": 0.3724,
-        "ema50": 0.3707,
-        "bb_high": 0.3811,
-        "bb_low": 0.3576,
-        "bb_pct": 0.8623,
-        "adx": 25.9596,
-        "atr": 0.0049,
-        "vol_avg20": 14505.6719,
-        "vol_ratio": 0.0466
-      },
-      "rationale": "AKT/USD: rule-based engine reads SHORT at 76.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.1997). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "ZIG/USD",
-      "exchange": "kraken",
-      "price": 0.0275,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 83.3,
-        "raw_score": -0.2678,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.854,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.476,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 58.7416
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.02885,
-        "take_profit": 0.0248,
-        "stop_distance_pct": 4.91,
-        "target_distance_pct": 9.82,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0275,
-        "high": 0.0275,
-        "low": 0.0275,
-        "close": 0.0275,
-        "volume": 0.0,
-        "rsi": 67.0728,
-        "macd": 0.0007,
-        "macd_signal": 0.0004,
+        "open": 0.0694,
+        "high": 0.0695,
+        "low": 0.0694,
+        "close": 0.0694,
+        "volume": 16018.1784,
+        "rsi": 67.7041,
+        "macd": 0.001,
+        "macd_signal": 0.0007,
         "macd_diff": 0.0003,
-        "ema20": 0.0258,
-        "ema50": 0.0252,
-        "bb_high": 0.0278,
-        "bb_low": 0.0231,
-        "bb_pct": 0.9256,
-        "adx": 58.7416,
+        "ema20": 0.0674,
+        "ema50": 0.0663,
+        "bb_high": 0.0702,
+        "bb_low": 0.0634,
+        "bb_pct": 0.8842,
+        "adx": 25.4957,
         "atr": 0.0009,
-        "vol_avg20": 220863.1512,
-        "vol_ratio": 0.0
+        "vol_avg20": 76928.7871,
+        "vol_ratio": 0.2082
       },
-      "rationale": "ZIG/USD: rule-based engine reads SHORT at 83.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2678). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "PEAQ/USD",
-      "exchange": "kraken",
-      "price": 0.0167,
-      "signal": {
-        "direction": "LONG",
-        "confidence_pct": 79.8,
-        "raw_score": 0.2294,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": 0.813,
-          "macd_score": -0.0,
-          "ema_trend_score": -0.457,
-          "bollinger_score": 0.785,
-          "volume_score": 0.0,
-          "adx": 30.6193
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.0161,
-        "take_profit": 0.0179,
-        "stop_distance_pct": 3.59,
-        "target_distance_pct": 7.19,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0166,
-        "high": 0.0168,
-        "low": 0.0165,
-        "close": 0.0167,
-        "volume": 43004.5884,
-        "rsi": 33.7481,
-        "macd": -0.0002,
-        "macd_signal": -0.0002,
-        "macd_diff": -0.0,
-        "ema20": 0.0171,
-        "ema50": 0.0175,
-        "bb_high": 0.0177,
-        "bb_low": 0.0165,
-        "bb_pct": 0.1077,
-        "adx": 30.6193,
-        "atr": 0.0004,
-        "vol_avg20": 338036.3284,
-        "vol_ratio": 0.1272
-      },
-      "rationale": "PEAQ/USD: rule-based engine reads LONG at 79.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score 0.2294). [AI explanation unavailable this cycle.]"
+      "rationale": "SYRUP/USD: rule-based engine reads SHORT at 83.5% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2698). [AI explanation unavailable this cycle.]"
     },
     {
       "symbol": "BONK/USD",
@@ -2125,16 +2728,16 @@
       "price": 0.0,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 82.4,
-        "raw_score": -0.2568,
+        "confidence_pct": 91.3,
+        "raw_score": -0.392,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.567,
+          "rsi_score": -0.968,
           "macd_score": 0.0,
           "ema_trend_score": 0.0,
-          "bollinger_score": -0.766,
+          "bollinger_score": -1.0,
           "volume_score": 0.0,
-          "adx": 52.6583
+          "adx": 56.6662
         }
       },
       "risk_levels": null,
@@ -2143,8 +2746,8 @@
         "high": 0.0,
         "low": 0.0,
         "close": 0.0,
-        "volume": 861875362.5403,
-        "rsi": 61.3497,
+        "volume": 1001586763.5926,
+        "rsi": 69.3617,
         "macd": 0.0,
         "macd_signal": 0.0,
         "macd_diff": 0.0,
@@ -2152,301 +2755,253 @@
         "ema50": 0.0,
         "bb_high": 0.0,
         "bb_low": 0.0,
-        "bb_pct": 0.8832,
-        "adx": 52.6583,
+        "bb_pct": 0.9132,
+        "adx": 56.6662,
         "atr": 0.0,
-        "vol_avg20": 2274840717.3129,
-        "vol_ratio": 0.3789
+        "vol_avg20": 2592721035.9809,
+        "vol_ratio": 0.3863
       },
-      "rationale": "BONK/USD: rule-based engine reads SHORT at 82.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2568). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "SYRUP/USD",
-      "exchange": "kraken",
-      "price": 0.0674,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 80.5,
-        "raw_score": -0.2362,
-        "trend_strength": "choppy",
-        "breakdown": {
-          "rsi_score": -0.497,
-          "macd_score": 0.001,
-          "ema_trend_score": 0.152,
-          "bollinger_score": -1.0,
-          "volume_score": -1.0,
-          "adx": 16.315
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.0689,
-        "take_profit": 0.0644,
-        "stop_distance_pct": 2.23,
-        "target_distance_pct": 4.45,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0668,
-        "high": 0.0687,
-        "low": 0.0668,
-        "close": 0.0674,
-        "volume": 312124.285,
-        "rsi": 59.9418,
-        "macd": 0.0004,
-        "macd_signal": 0.0002,
-        "macd_diff": 0.0001,
-        "ema20": 0.0661,
-        "ema50": 0.0656,
-        "bb_high": 0.0674,
-        "bb_low": 0.0642,
-        "bb_pct": 1.015,
-        "adx": 16.315,
-        "atr": 0.001,
-        "vol_avg20": 69576.6589,
-        "vol_ratio": 4.486
-      },
-      "rationale": "SYRUP/USD: rule-based engine reads SHORT at 80.5% confidence in a choppy market (RSI/MACD/EMA/Bollinger/volume composite score -0.2362). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "APT/USD",
-      "exchange": "kraken",
-      "price": 0.3651,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 80.8,
-        "raw_score": -0.2398,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.95,
-          "macd_score": 0.004,
-          "ema_trend_score": 0.526,
-          "bollinger_score": -0.725,
-          "volume_score": 0.0,
-          "adx": 38.1257
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.37125,
-        "take_profit": 0.3528,
-        "stop_distance_pct": 1.68,
-        "target_distance_pct": 3.37,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.3632,
-        "high": 0.3651,
-        "low": 0.3631,
-        "close": 0.3651,
-        "volume": 4205.909,
-        "rsi": 68.9986,
-        "macd": 0.0059,
-        "macd_signal": 0.005,
-        "macd_diff": 0.0009,
-        "ema20": 0.3548,
-        "ema50": 0.3457,
-        "bb_high": 0.3701,
-        "bb_low": 0.334,
-        "bb_pct": 0.8626,
-        "adx": 38.1257,
-        "atr": 0.0041,
-        "vol_avg20": 13460.7249,
-        "vol_ratio": 0.3125
-      },
-      "rationale": "APT/USD: rule-based engine reads SHORT at 80.8% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2398). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "NPC/USD",
-      "exchange": "kraken",
-      "price": 0.0098,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 81.6,
-        "raw_score": -0.2479,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.919,
-          "macd_score": 0.0,
-          "ema_trend_score": 0.659,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 29.4799
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.0101,
-        "take_profit": 0.0092,
-        "stop_distance_pct": 3.06,
-        "target_distance_pct": 6.12,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.0097,
-        "high": 0.0098,
-        "low": 0.0097,
-        "close": 0.0098,
-        "volume": 49255.4005,
-        "rsi": 68.3847,
-        "macd": 0.0002,
-        "macd_signal": 0.0002,
-        "macd_diff": 0.0,
-        "ema20": 0.0094,
-        "ema50": 0.0091,
-        "bb_high": 0.0099,
-        "bb_low": 0.0087,
-        "bb_pct": 0.9221,
-        "adx": 29.4799,
-        "atr": 0.0002,
-        "vol_avg20": 549116.1742,
-        "vol_ratio": 0.0897
-      },
-      "rationale": "NPC/USD: rule-based engine reads SHORT at 81.6% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2479). [AI explanation unavailable this cycle.]"
+      "rationale": "BONK/USD: rule-based engine reads SHORT at 91.3% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.392). [AI explanation unavailable this cycle.]"
     },
     {
       "symbol": "ETC/USD",
       "exchange": "kraken",
-      "price": 4.865,
+      "price": 5.032,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 83.0,
-        "raw_score": -0.2644,
+        "confidence_pct": 80.9,
+        "raw_score": -0.2404,
         "trend_strength": "trending",
         "breakdown": {
-          "rsi_score": -0.891,
-          "macd_score": 0.067,
-          "ema_trend_score": 0.283,
-          "bollinger_score": -0.766,
+          "rsi_score": -1.0,
+          "macd_score": 0.114,
+          "ema_trend_score": 0.464,
+          "bollinger_score": -0.744,
           "volume_score": 0.0,
-          "adx": 25.6634
+          "adx": 36.7655
         }
       },
       "risk_levels": {
-        "stop_loss": 4.92425,
-        "take_profit": 4.7465,
-        "stop_distance_pct": 1.22,
-        "target_distance_pct": 2.44,
+        "stop_loss": 5.1028,
+        "take_profit": 4.8904,
+        "stop_distance_pct": 1.41,
+        "target_distance_pct": 2.81,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 4.857,
-        "high": 4.865,
-        "low": 4.857,
-        "close": 4.865,
-        "volume": 41.7287,
-        "rsi": 67.8198,
-        "macd": 0.0507,
-        "macd_signal": 0.0373,
-        "macd_diff": 0.0134,
-        "ema20": 4.7714,
-        "ema50": 4.7049,
-        "bb_high": 4.9029,
-        "bb_low": 4.5789,
-        "bb_pct": 0.8831,
-        "adx": 25.6634,
-        "atr": 0.0395,
-        "vol_avg20": 805.6219,
-        "vol_ratio": 0.0518
+        "open": 5.054,
+        "high": 5.054,
+        "low": 5.018,
+        "close": 5.032,
+        "volume": 361.7759,
+        "rsi": 73.5723,
+        "macd": 0.0915,
+        "macd_signal": 0.0687,
+        "macd_diff": 0.0228,
+        "ema20": 4.8756,
+        "ema50": 4.7651,
+        "bb_high": 5.1001,
+        "bb_low": 4.5675,
+        "bb_pct": 0.8721,
+        "adx": 36.7655,
+        "atr": 0.0472,
+        "vol_avg20": 1013.0678,
+        "vol_ratio": 0.3571
       },
-      "rationale": "ETC/USD: rule-based engine reads SHORT at 83.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2644). [AI explanation unavailable this cycle.]"
+      "rationale": "ETC/USD: rule-based engine reads SHORT at 80.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2404). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "AR/USD",
+      "exchange": "kraken",
+      "price": 2.078,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 84.7,
+        "raw_score": -0.2858,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.075,
+          "ema_trend_score": 0.477,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 36.986
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 2.1137,
+        "take_profit": 2.0066,
+        "stop_distance_pct": 1.72,
+        "target_distance_pct": 3.44,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 2.087,
+        "high": 2.094,
+        "low": 2.068,
+        "close": 2.078,
+        "volume": 1774.342,
+        "rsi": 77.9013,
+        "macd": 0.0402,
+        "macd_signal": 0.0252,
+        "macd_diff": 0.015,
+        "ema20": 1.9772,
+        "ema50": 1.9311,
+        "bb_high": 2.0802,
+        "bb_low": 1.8266,
+        "bb_pct": 0.9913,
+        "adx": 36.986,
+        "atr": 0.0238,
+        "vol_avg20": 2339.845,
+        "vol_ratio": 0.7583
+      },
+      "rationale": "AR/USD: rule-based engine reads SHORT at 84.7% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2858). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "MORPHO/USD",
+      "exchange": "kraken",
+      "price": 1.6184,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 80.0,
+        "raw_score": -0.2311,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.054,
+          "ema_trend_score": 0.777,
+          "bollinger_score": -1.0,
+          "volume_score": 0.0,
+          "adx": 41.6743
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 1.6469,
+        "take_profit": 1.5614,
+        "stop_distance_pct": 1.76,
+        "target_distance_pct": 3.52,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 1.6083,
+        "high": 1.6207,
+        "low": 1.6076,
+        "close": 1.6184,
+        "volume": 816.5258,
+        "rsi": 84.8938,
+        "macd": 0.0415,
+        "macd_signal": 0.0306,
+        "macd_diff": 0.0109,
+        "ema20": 1.5276,
+        "ema50": 1.4705,
+        "bb_high": 1.6192,
+        "bb_low": 1.405,
+        "bb_pct": 0.9963,
+        "adx": 41.6743,
+        "atr": 0.019,
+        "vol_avg20": 2801.469,
+        "vol_ratio": 0.2915
+      },
+      "rationale": "MORPHO/USD: rule-based engine reads SHORT at 80.0% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2311). [AI explanation unavailable this cycle.]"
+    },
+    {
+      "symbol": "BAT/USD",
+      "exchange": "kraken",
+      "price": 0.0696,
+      "signal": {
+        "direction": "SHORT",
+        "confidence_pct": 86.1,
+        "raw_score": -0.3038,
+        "trend_strength": "trending",
+        "breakdown": {
+          "rsi_score": -1.0,
+          "macd_score": 0.003,
+          "ema_trend_score": 0.671,
+          "bollinger_score": -1.0,
+          "volume_score": -0.257,
+          "adx": 47.3307
+        }
+      },
+      "risk_levels": {
+        "stop_loss": 0.07125,
+        "take_profit": 0.0663,
+        "stop_distance_pct": 2.37,
+        "target_distance_pct": 4.74,
+        "reward_risk_ratio": 2.0,
+        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
+      },
+      "indicators": {
+        "open": 0.068,
+        "high": 0.0696,
+        "low": 0.0678,
+        "close": 0.0696,
+        "volume": 105967.8536,
+        "rsi": 80.2712,
+        "macd": 0.0015,
+        "macd_signal": 0.001,
+        "macd_diff": 0.0005,
+        "ema20": 0.0647,
+        "ema50": 0.0626,
+        "bb_high": 0.0682,
+        "bb_low": 0.06,
+        "bb_pct": 1.1606,
+        "adx": 47.3307,
+        "atr": 0.0011,
+        "vol_avg20": 66815.3121,
+        "vol_ratio": 1.586
+      },
+      "rationale": "BAT/USD: rule-based engine reads SHORT at 86.1% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.3038). [AI explanation unavailable this cycle.]"
     },
     {
       "symbol": "AMA/USD",
       "exchange": "kraken",
-      "price": 0.035,
+      "price": 0.0355,
       "signal": {
         "direction": "SHORT",
-        "confidence_pct": 84.2,
-        "raw_score": -0.2787,
+        "confidence_pct": 78.9,
+        "raw_score": -0.2194,
         "trend_strength": "trending",
         "breakdown": {
           "rsi_score": -1.0,
           "macd_score": 0.001,
-          "ema_trend_score": 0.424,
-          "bollinger_score": -0.759,
+          "ema_trend_score": 0.599,
+          "bollinger_score": -0.595,
           "volume_score": 0.0,
-          "adx": 28.9626
+          "adx": 35.9293
         }
       },
       "risk_levels": {
-        "stop_loss": 0.03575,
-        "take_profit": 0.0335,
-        "stop_distance_pct": 2.14,
-        "target_distance_pct": 4.29,
+        "stop_loss": 0.03625,
+        "take_profit": 0.034,
+        "stop_distance_pct": 2.11,
+        "target_distance_pct": 4.23,
         "reward_risk_ratio": 2.0,
         "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
       },
       "indicators": {
-        "open": 0.0349,
-        "high": 0.035,
-        "low": 0.0349,
-        "close": 0.035,
-        "volume": 1573.4104,
-        "rsi": 72.475,
-        "macd": 0.0007,
-        "macd_signal": 0.0005,
-        "macd_diff": 0.0002,
-        "ema20": 0.0337,
-        "ema50": 0.033,
-        "bb_high": 0.0355,
-        "bb_low": 0.0313,
-        "bb_pct": 0.8794,
-        "adx": 28.9626,
+        "open": 0.0353,
+        "high": 0.0357,
+        "low": 0.0353,
+        "close": 0.0355,
+        "volume": 4537.1025,
+        "rsi": 70.541,
+        "macd": 0.0008,
+        "macd_signal": 0.0007,
+        "macd_diff": 0.0001,
+        "ema20": 0.0344,
+        "ema50": 0.0334,
+        "bb_high": 0.0364,
+        "bb_low": 0.0319,
+        "bb_pct": 0.7977,
+        "adx": 35.9293,
         "atr": 0.0005,
-        "vol_avg20": 132490.0303,
-        "vol_ratio": 0.0119
+        "vol_avg20": 136506.9051,
+        "vol_ratio": 0.0332
       },
-      "rationale": "AMA/USD: rule-based engine reads SHORT at 84.2% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2787). [AI explanation unavailable this cycle.]"
-    },
-    {
-      "symbol": "LDO/USD",
-      "exchange": "kraken",
-      "price": 0.2154,
-      "signal": {
-        "direction": "SHORT",
-        "confidence_pct": 83.4,
-        "raw_score": -0.2693,
-        "trend_strength": "trending",
-        "breakdown": {
-          "rsi_score": -0.95,
-          "macd_score": 0.002,
-          "ema_trend_score": 0.589,
-          "bollinger_score": -1.0,
-          "volume_score": 0.0,
-          "adx": 49.5516
-        }
-      },
-      "risk_levels": {
-        "stop_loss": 0.219,
-        "take_profit": 0.2082,
-        "stop_distance_pct": 1.67,
-        "target_distance_pct": 3.34,
-        "reward_risk_ratio": 2.0,
-        "note": "Reference levels from recent volatility (ATR), not personalized advice. Size any position/leverage so the stop distance matches what you're willing to risk."
-      },
-      "indicators": {
-        "open": 0.2145,
-        "high": 0.2154,
-        "low": 0.2144,
-        "close": 0.2154,
-        "volume": 2985.5476,
-        "rsi": 69.0041,
-        "macd": 0.0031,
-        "macd_signal": 0.0028,
-        "macd_diff": 0.0004,
-        "ema20": 0.2099,
-        "ema50": 0.2039,
-        "bb_high": 0.2167,
-        "bb_low": 0.201,
-        "bb_pct": 0.92,
-        "adx": 49.5516,
-        "atr": 0.0024,
-        "vol_avg20": 19767.6439,
-        "vol_ratio": 0.151
-      },
-      "rationale": "LDO/USD: rule-based engine reads SHORT at 83.4% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2693). [AI explanation unavailable this cycle.]"
+      "rationale": "AMA/USD: rule-based engine reads SHORT at 78.9% confidence in a trending market (RSI/MACD/EMA/Bollinger/volume composite score -0.2194). [AI explanation unavailable this cycle.]"
     }
   ]
 }
